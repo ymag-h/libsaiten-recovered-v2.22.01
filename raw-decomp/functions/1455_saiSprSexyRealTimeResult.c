@@ -1,0 +1,30 @@
+// FUNC: saiSprSexyRealTimeResult
+// ENTRY: 00161450 SIG: undefined saiSprSexyRealTimeResult()
+// THUNK: false
+
+undefined8 saiSprSexyRealTimeResult(int param_1,undefined8 *param_2)
+
+{
+  undefined4 uVar1;
+  undefined8 uVar2;
+  long lVar3;
+  
+  uVar2 = 0xfffe0012;
+  if ((param_1 - 1U < 2) && (param_2 != (undefined8 *)0x0)) {
+    *param_2 = 0;
+    param_2[1] = 0;
+    lVar3 = (long)(int)(param_1 - 1U) * 0xbc;
+    *(undefined4 *)(param_2 + 2) = 0;
+    *(undefined4 *)param_2 = *(undefined4 *)(&DAT_005bdc0c + lVar3);
+    *(undefined4 *)((long)param_2 + 4) = *(undefined4 *)(&DAT_005bdc10 + lVar3);
+    *(undefined4 *)(param_2 + 1) = *(undefined4 *)(&DAT_005bdc14 + lVar3);
+    uVar1 = *(undefined4 *)(&DAT_005bdc1c + lVar3);
+    *(undefined4 *)((long)param_2 + 0xc) = *(undefined4 *)(&DAT_005bdc18 + lVar3);
+    *(undefined4 *)(param_2 + 2) = uVar1;
+    uVar2 = 0;
+  }
+  return uVar2;
+}
+
+
+

@@ -1,0 +1,835 @@
+[
+  {
+    "function": "saitenApiInitialize",
+    "address": 190208,
+    "size": 251,
+    "source_file": "saitenApi.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenApiTerminate",
+    "address": 190464,
+    "size": 142,
+    "source_file": "saitenApi.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenApiPowerOn",
+    "address": 190608,
+    "size": 142,
+    "source_file": "saitenApi.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenApiPowerOff",
+    "address": 190752,
+    "size": 134,
+    "source_file": "saitenApi.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenApiOpen",
+    "address": 190896,
+    "size": 166,
+    "source_file": "saitenApi.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenApiClose",
+    "address": 191072,
+    "size": 134,
+    "source_file": "saitenApi.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenApiStart",
+    "address": 191216,
+    "size": 134,
+    "source_file": "saitenApi.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenApiStop",
+    "address": 191360,
+    "size": 134,
+    "source_file": "saitenApi.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenApiRestart",
+    "address": 191504,
+    "size": 134,
+    "source_file": "saitenApi.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenApiFixTrialPlay",
+    "address": 191648,
+    "size": 134,
+    "source_file": "saitenApi.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenApiControl",
+    "address": 191808,
+    "size": 224,
+    "source_file": "saitenApi.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "gameSaitenGetModeChk",
+    "address": 196832,
+    "size": 224,
+    "source_file": "gamesaiten.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "gameSaitenControlChk",
+    "address": 202976,
+    "size": 400,
+    "source_file": "gamesaiten.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "gameSaitenControlArgChk",
+    "address": 203376,
+    "size": 91,
+    "source_file": "gamesaiten.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenControlALL",
+    "address": 203472,
+    "size": 242,
+    "source_file": "gamesaiten.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenControlG100",
+    "address": 203728,
+    "size": 1361,
+    "source_file": "gamesaiten.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenControlSPR",
+    "address": 205104,
+    "size": 1129,
+    "source_file": "gamesaiten.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenControlCAL",
+    "address": 206240,
+    "size": 335,
+    "source_file": "gamesaiten.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenApiCallBack",
+    "address": 206576,
+    "size": 555,
+    "source_file": "gamesaiten.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenMidiMsgGet",
+    "address": 208336,
+    "size": 3408,
+    "source_file": "saitenmidi.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenWipeDumpTag",
+    "address": 213424,
+    "size": 281,
+    "source_file": "saitenwipe.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenWipeAnalysisInfoDump",
+    "address": 213712,
+    "size": 956,
+    "source_file": "saitenwipe.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenWipeOpen",
+    "address": 214672,
+    "size": 128,
+    "source_file": "saitenwipe.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenWipeReffAnalysis",
+    "address": 214816,
+    "size": 589,
+    "source_file": "saitenwipe.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenEngineSetWipeInfo",
+    "address": 215472,
+    "size": 111,
+    "source_file": "saitenwipe.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "sprEngineSetWipeInfo",
+    "address": 216000,
+    "size": 254,
+    "source_file": "saitenwipe.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenCaloryGetScore",
+    "address": 218096,
+    "size": 724,
+    "source_file": "saitencalory.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenSongSecAnalysisInfoDump",
+    "address": 221328,
+    "size": 988,
+    "source_file": "saitensongsec.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "GetTotalFF",
+    "address": 226880,
+    "size": 182,
+    "source_file": "saitentotal.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "GetTotalResetVideoScore",
+    "address": 227072,
+    "size": 55,
+    "source_file": "saitentotal.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "GetTotalScore",
+    "address": 227136,
+    "size": 1049,
+    "source_file": "saitentotal.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenEngineSetFFEvo",
+    "address": 233616,
+    "size": 121,
+    "source_file": "saitenengine2.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenEngineReSetFFEvo",
+    "address": 233744,
+    "size": 121,
+    "source_file": "saitenengine2.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenEngineSetFFStopEvo",
+    "address": 233872,
+    "size": 128,
+    "source_file": "saitenengine2.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenEngineSetVideoMode",
+    "address": 234032,
+    "size": 56,
+    "source_file": "saitenengine2.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenEngineGetTotalScoreEvo",
+    "address": 234304,
+    "size": 298,
+    "source_file": "saitenengine2.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenRefeAnalysisInfoDump",
+    "address": 243280,
+    "size": 988,
+    "source_file": "saitenrefe.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenReffAnalysis_",
+    "address": 244336,
+    "size": 908,
+    "source_file": "saitenrefe.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenReffAnalizeNoteBoarder",
+    "address": 245264,
+    "size": 1578,
+    "source_file": "saitenrefe.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenRefeOpen",
+    "address": 246848,
+    "size": 465,
+    "source_file": "saitenrefe.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenCalcTotalTime",
+    "address": 248064,
+    "size": 203,
+    "source_file": "saitentime.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenG100Initialize",
+    "address": 249296,
+    "size": 182,
+    "source_file": "saiG100.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenG100Terminate",
+    "address": 249488,
+    "size": 169,
+    "source_file": "saiG100.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenG100Close",
+    "address": 249744,
+    "size": 820,
+    "source_file": "saiG100.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenLoadMaxScore",
+    "address": 253312,
+    "size": 391,
+    "source_file": "saiG100.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenLoadRandScore",
+    "address": 253712,
+    "size": 350,
+    "source_file": "saiG100.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenLoadDecreScore",
+    "address": 254064,
+    "size": 513,
+    "source_file": "saiG100.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenLoad100Score",
+    "address": 254592,
+    "size": 350,
+    "source_file": "saiG100.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenLoadFFCtrl",
+    "address": 254944,
+    "size": 339,
+    "source_file": "saiG100.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiG100sungtimeInitialize",
+    "address": 255888,
+    "size": 145,
+    "source_file": "saiG100sungtime.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiG100sungtimeStop",
+    "address": 256224,
+    "size": 64,
+    "source_file": "saiG100sungtime.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiG100sungtimePauseOff",
+    "address": 256512,
+    "size": 242,
+    "source_file": "saiG100sungtime.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprMidiMsgGet",
+    "address": 256976,
+    "size": 2529,
+    "source_file": "saiSprmidi.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprCalcTotalTime",
+    "address": 259680,
+    "size": 174,
+    "source_file": "saiSprtime.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprCalcBaseTotalTime",
+    "address": 259888,
+    "size": 58,
+    "source_file": "saiSprtime.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprSetTotalTime",
+    "address": 260016,
+    "size": 60,
+    "source_file": "saiSprtime.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprMmsMtrackHook",
+    "address": 260080,
+    "size": 316,
+    "source_file": "saiSprmms.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprSetRealTimeUpdate",
+    "address": 262608,
+    "size": 1647,
+    "source_file": "saiSprrtpram.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenSprInitialize",
+    "address": 266064,
+    "size": 156,
+    "source_file": "saiSpr.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenSprPowerOn",
+    "address": 266304,
+    "size": 688,
+    "source_file": "saiSpr.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenSprOpen",
+    "address": 267072,
+    "size": 2073,
+    "source_file": "saiSpr.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprFileInitialize",
+    "address": 275872,
+    "size": 179,
+    "source_file": "saiSprfile.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprFileOpen",
+    "address": 276144,
+    "size": 468,
+    "source_file": "saiSprfile.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprFileRestart",
+    "address": 276800,
+    "size": 264,
+    "source_file": "saiSprfile.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprSungResult",
+    "address": 277696,
+    "size": 370,
+    "source_file": "saiSprsung.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprEngineSetFF",
+    "address": 279936,
+    "size": 140,
+    "source_file": "saiSprengine.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprEngineReSetFF",
+    "address": 280080,
+    "size": 140,
+    "source_file": "saiSprengine.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprEngineSetFFStop",
+    "address": 280224,
+    "size": 152,
+    "source_file": "saiSprengine.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprEngineSetVideoMode",
+    "address": 280448,
+    "size": 56,
+    "source_file": "saiSprengine.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprEngineGetTotalScore",
+    "address": 281632,
+    "size": 282,
+    "source_file": "saiSprengine.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprEngineEvalTotalScoreLine",
+    "address": 281936,
+    "size": 1281,
+    "source_file": "saiSprengine.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprEngineEvalTotalScoreMix",
+    "address": 283232,
+    "size": 1501,
+    "source_file": "saiSprengine.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprEngineEvalTotalScore",
+    "address": 284736,
+    "size": 128,
+    "source_file": "saiSprengine.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprEngineEvalRealtimeScore",
+    "address": 284864,
+    "size": 802,
+    "source_file": "saiSprengine.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprEngineEvalSectionScore",
+    "address": 285680,
+    "size": 979,
+    "source_file": "saiSprengine.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprConfCommonDump",
+    "address": 317984,
+    "size": 287,
+    "source_file": "saitenConf.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saitenConfAllDump",
+    "address": 318528,
+    "size": 247,
+    "source_file": "saitenConfAll.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saisprConfDSPDump",
+    "address": 318976,
+    "size": 153,
+    "source_file": "saiSprConfDSP.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saisprConfElementDump",
+    "address": 319328,
+    "size": 345,
+    "source_file": "saiSprConfElement.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saisprConfScoreingDump",
+    "address": 319888,
+    "size": 217,
+    "source_file": "saiSprConfScoreing.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprMemmoveBufDirAccess",
+    "address": 322560,
+    "size": 77,
+    "source_file": "saiSprMemmove.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprMemmoveStructDirAcsess",
+    "address": 323344,
+    "size": 98,
+    "source_file": "saiSprMemmove.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprNoteInitialize",
+    "address": 335872,
+    "size": 5289,
+    "source_file": "saiSprNote.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saisprConfElementNoteDump",
+    "address": 355744,
+    "size": 5015,
+    "source_file": "saiSprNoteConf.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saisprConfElementScoopStartPitchDump",
+    "address": 375920,
+    "size": 59,
+    "source_file": "saiSprScoopConf.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saisprConfElementScoopSlopeDump",
+    "address": 376080,
+    "size": 59,
+    "source_file": "saiSprScoopConf.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saisprConfElementScoopScoopLineDump",
+    "address": 376224,
+    "size": 59,
+    "source_file": "saiSprScoopConf.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saisprConfElementScoopTimeLimitDump",
+    "address": 376384,
+    "size": 59,
+    "source_file": "saiSprScoopConf.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saisprConfElementTimingDump",
+    "address": 380304,
+    "size": 273,
+    "source_file": "saiSprTimingConf.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saisprConfElementEmotionDump",
+    "address": 388592,
+    "size": 546,
+    "source_file": "saiSprEmotionConf.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saisprConfElementEmoInjusticeDump",
+    "address": 395728,
+    "size": 705,
+    "source_file": "saiSprEmoInjuConf.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saisprConfElementOvertoneDump",
+    "address": 480528,
+    "size": 167,
+    "source_file": "saiSprOvertoneConf.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprScrNoteInitialize",
+    "address": 484448,
+    "size": 1231,
+    "source_file": "saiSprScrNote.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saisprConfScoringNoteDump",
+    "address": 486496,
+    "size": 653,
+    "source_file": "saiSprScrNoteConf.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprScrPNoteInitialize",
+    "address": 487376,
+    "size": 1231,
+    "source_file": "saiSprScrPNote.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saisprConfScoringPNoteDump",
+    "address": 489584,
+    "size": 701,
+    "source_file": "saiSprScrPNoteConf.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprScrRythmInitialize",
+    "address": 490496,
+    "size": 1095,
+    "source_file": "saiSprScrRythm.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saisprConfScoringRythmDump",
+    "address": 492608,
+    "size": 704,
+    "source_file": "saiSprScrRythmConf.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprScrExpScpReset",
+    "address": 494608,
+    "size": 847,
+    "source_file": "saiSprScrExp.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprScrExpFallReset",
+    "address": 495456,
+    "size": 847,
+    "source_file": "saiSprScrExp.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprScrExpKbsReset",
+    "address": 496304,
+    "size": 847,
+    "source_file": "saiSprScrExp.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprScrExpSexyReset",
+    "address": 497152,
+    "size": 847,
+    "source_file": "saiSprScrExp.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprScrExpSSutReset",
+    "address": 498000,
+    "size": 847,
+    "source_file": "saiSprScrExp.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprScrExpLSutReset",
+    "address": 498848,
+    "size": 847,
+    "source_file": "saiSprScrExp.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprScrExpInitialize",
+    "address": 499696,
+    "size": 38940,
+    "source_file": "saiSprScrExp.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saisprConfScoringExpDump",
+    "address": 549568,
+    "size": 2432,
+    "source_file": "saiSprScrExpConf.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprScrStabilityInitialize",
+    "address": 552448,
+    "size": 827,
+    "source_file": "saiSprScrStability.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saisprConfScoringStabilityDump",
+    "address": 554288,
+    "size": 704,
+    "source_file": "saiSprScrStabilityConf.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprScrVibLt3DReset",
+    "address": 556944,
+    "size": 855,
+    "source_file": "saiSprScrVibLt.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprScrVibLtInitialize",
+    "address": 557808,
+    "size": 8092,
+    "source_file": "saiSprScrVibLt.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saisprConfScoringVibLtDump",
+    "address": 570592,
+    "size": 1795,
+    "source_file": "saiSprScrVibLtConf.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprScrTotalRythmReset",
+    "address": 588224,
+    "size": 855,
+    "source_file": "saiSprScrTotal.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprScrTotalExpReset",
+    "address": 589088,
+    "size": 855,
+    "source_file": "saiSprScrTotal.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprScrTotalStabilityReset",
+    "address": 589952,
+    "size": 855,
+    "source_file": "saiSprScrTotal.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprScrTotalVibLongReset",
+    "address": 590816,
+    "size": 855,
+    "source_file": "saiSprScrTotal.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprScrTotalHibikiReset",
+    "address": 591680,
+    "size": 855,
+    "source_file": "saiSprScrTotal.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprScrTotalOvertoneReset",
+    "address": 592544,
+    "size": 855,
+    "source_file": "saiSprScrTotal.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saiSprScrTotalInitialize",
+    "address": 593408,
+    "size": 54924,
+    "source_file": "saiSprScrTotal.c",
+    "evidence": "direct RIP-relative reference"
+  },
+  {
+    "function": "saisprConfScoringTotalDump",
+    "address": 661888,
+    "size": 3808,
+    "source_file": "saiSprScrTotalConf.c",
+    "evidence": "direct RIP-relative reference"
+  }
+]

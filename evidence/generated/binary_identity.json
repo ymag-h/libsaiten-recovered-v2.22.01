@@ -1,0 +1,10 @@
+{
+  "path_at_extraction": "C:\\Users\\hinatasa\\Documents\\WorkingSpace\\DK\\v2.22.01-uploadable\\toolchain\\lib\\libSaiten.so",
+  "size": 895216,
+  "sha256": "71e89acb78d83127a2b506f794b5b969a4a5afa381caabce8b8f4ad8196dd1df",
+  "build_id": "4d157d126393d17253c5a2aa5717a2a40ec5d546",
+  "elf_class": 64,
+  "machine": "EM_X86_64",
+  "type": "ET_DYN",
+  "compiler_marker": "GCC: (Ubuntu 5.4.0-6ubuntu1~16.04.4) 5.4.0 20160609"
+}

@@ -1,0 +1,17 @@
+// FUNC: <EXTERNAL>::memmove
+// ENTRY: 0012d870 SIG: void * memmove(void * __dest, void * __src, size_t __n)
+// THUNK: true
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void * memmove(void *__dest,void *__src,size_t __n)
+
+{
+  void *pvVar1;
+  
+  pvVar1 = memmove(__dest,__src,__n);
+  return pvVar1;
+}
+
+
+

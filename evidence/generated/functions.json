@@ -1,0 +1,8584 @@
+[
+  {
+    "address": 178536,
+    "size": 0,
+    "name": "_init",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 190208,
+    "size": 251,
+    "name": "saitenApiInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 190464,
+    "size": 142,
+    "name": "saitenApiTerminate",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 190608,
+    "size": 142,
+    "name": "saitenApiPowerOn",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 190752,
+    "size": 134,
+    "name": "saitenApiPowerOff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 190896,
+    "size": 166,
+    "name": "saitenApiOpen",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 191072,
+    "size": 134,
+    "name": "saitenApiClose",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 191216,
+    "size": 134,
+    "name": "saitenApiStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 191360,
+    "size": 134,
+    "name": "saitenApiStop",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 191504,
+    "size": 134,
+    "name": "saitenApiRestart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 191648,
+    "size": 134,
+    "name": "saitenApiFixTrialPlay",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 191792,
+    "size": 5,
+    "name": "saitenApiGetStat",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 191808,
+    "size": 224,
+    "name": "saitenApiControl",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 192032,
+    "size": 1325,
+    "name": "getVibratoInfo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 193360,
+    "size": 525,
+    "name": "saitenVibrateSts",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 193888,
+    "size": 231,
+    "name": "saitenVibrateInit",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 196656,
+    "size": 155,
+    "name": "gameSaitenSetMode",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 196816,
+    "size": 7,
+    "name": "gameSaitenGetType",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 196832,
+    "size": 224,
+    "name": "gameSaitenGetModeChk",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 197056,
+    "size": 9,
+    "name": "gameSaitenSetEnkaPops",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 197072,
+    "size": 7,
+    "name": "gameSaitenGetEnkaPops",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 197088,
+    "size": 9,
+    "name": "gameSaitenSetRefType",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 197104,
+    "size": 7,
+    "name": "gameSaitenGetRefType",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 197120,
+    "size": 146,
+    "name": "gameSaitenCurSongSetMode",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 197280,
+    "size": 5,
+    "name": "gameSaitenCurSongReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 197296,
+    "size": 71,
+    "name": "gameSaitenCurSongGetMode",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 197376,
+    "size": 7,
+    "name": "gameSaitenCurSongSaiten",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 197392,
+    "size": 79,
+    "name": "gameSaitenSetTag",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 197472,
+    "size": 8,
+    "name": "gameSaitenGetTag",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 202896,
+    "size": 21,
+    "name": "gameSaitenReSetTag",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 202928,
+    "size": 13,
+    "name": "gameSaitenSetCallBackFunc",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 202944,
+    "size": 17,
+    "name": "gameSaitenReSetCallBackFunc",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 202976,
+    "size": 400,
+    "name": "gameSaitenControlChk",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 203376,
+    "size": 91,
+    "name": "gameSaitenControlArgChk",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 203472,
+    "size": 242,
+    "name": "saitenControlALL",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 203728,
+    "size": 1361,
+    "name": "saitenControlG100",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 205104,
+    "size": 1129,
+    "name": "saitenControlSPR",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 206240,
+    "size": 335,
+    "name": "saitenControlCAL",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 206576,
+    "size": 555,
+    "name": "saitenApiCallBack",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 207136,
+    "size": 8,
+    "name": "saitenMalloc",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 207152,
+    "size": 5,
+    "name": "saitenFree",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 207168,
+    "size": 15,
+    "name": "saitenBufInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 207184,
+    "size": 30,
+    "name": "saitenBufReleaseMemory",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 207216,
+    "size": 87,
+    "name": "saitenBufGetMemory",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 207312,
+    "size": 42,
+    "name": "saitenBufReset12",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 207360,
+    "size": 2,
+    "name": "saitenBufReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 207376,
+    "size": 138,
+    "name": "saitenBufPutPin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 207520,
+    "size": 71,
+    "name": "saitenBufAccessResetEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 207600,
+    "size": 94,
+    "name": "saitenBufScanCurrentEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 207696,
+    "size": 102,
+    "name": "saitenBufScanNextEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 207808,
+    "size": 94,
+    "name": "saitenBufScanLastEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 207904,
+    "size": 118,
+    "name": "saitenBufNextEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 208032,
+    "size": 102,
+    "name": "saitenBufLastEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 208144,
+    "size": 122,
+    "name": "saitenMidiMsgInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 208272,
+    "size": 56,
+    "name": "saitenMidiTimeCalc",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 208336,
+    "size": 3408,
+    "name": "saitenMidiMsgGet",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 211744,
+    "size": 327,
+    "name": "SampleShift",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 212080,
+    "size": 41,
+    "name": "Note2Sample",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 212128,
+    "size": 101,
+    "name": "Sample2Cent",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 212240,
+    "size": 41,
+    "name": "saitenScopeInit",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 212288,
+    "size": 504,
+    "name": "saitenGetScoopSts",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 212800,
+    "size": 95,
+    "name": "saitenTimingInit",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 212896,
+    "size": 346,
+    "name": "saitenGetTimingSts",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 213248,
+    "size": 162,
+    "name": "saitenWipeDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 213424,
+    "size": 281,
+    "name": "saitenWipeDumpTag",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 213712,
+    "size": 956,
+    "name": "saitenWipeAnalysisInfoDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 214672,
+    "size": 128,
+    "name": "saitenWipeOpen",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 214800,
+    "size": 3,
+    "name": "saitenWipeClose",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 214816,
+    "size": 589,
+    "name": "saitenWipeReffAnalysis",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 215408,
+    "size": 49,
+    "name": "saitenWipeSongInfo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 215472,
+    "size": 111,
+    "name": "saitenEngineSetWipeInfo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 215584,
+    "size": 52,
+    "name": "saitenTlpGet",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 215648,
+    "size": 313,
+    "name": "saitenEngineChkWipe",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 215968,
+    "size": 31,
+    "name": "saitenEngineGetInfoWipe",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 216000,
+    "size": 254,
+    "name": "sprEngineSetWipeInfo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 216256,
+    "size": 52,
+    "name": "sprEngineTlpGet",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 216320,
+    "size": 313,
+    "name": "sprEngineChkWipe",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 216640,
+    "size": 31,
+    "name": "sprEngineGetInfoWipe",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 217232,
+    "size": 125,
+    "name": "saitenCaloryInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 217360,
+    "size": 151,
+    "name": "saitenCaloryOpen",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 217520,
+    "size": 147,
+    "name": "saitenCaloryOpenReportError",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 217680,
+    "size": 154,
+    "name": "saitenCaloryRestart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 217840,
+    "size": 21,
+    "name": "saitenCalorySetTrialValid",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 217872,
+    "size": 11,
+    "name": "saitenCaloryFinishTrial",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 217888,
+    "size": 202,
+    "name": "saitenCaloryMidiMsg",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 218096,
+    "size": 724,
+    "name": "saitenCaloryGetScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 218832,
+    "size": 95,
+    "name": "saitenCaloryClose",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 218928,
+    "size": 199,
+    "name": "saitenmmsMtrackRestartMark",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 219136,
+    "size": 726,
+    "name": "saitenmmsMtrackHook",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 219872,
+    "size": 7,
+    "name": "saitenEnsoGetVideoStates",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 219888,
+    "size": 40,
+    "name": "saitenEnsoMarkGet",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 219936,
+    "size": 37,
+    "name": "saitenEnsoSabiStates",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 221328,
+    "size": 988,
+    "name": "saitenSongSecAnalysisInfoDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 222320,
+    "size": 108,
+    "name": "saitenSongSecOpen",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 222432,
+    "size": 47,
+    "name": "saitenSongSecClose",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 222480,
+    "size": 355,
+    "name": "saitenSongSecAnalysis",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 222848,
+    "size": 98,
+    "name": "saitenSongSecGetSingFullLength",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 222960,
+    "size": 152,
+    "name": "saitenSongSecGetSingLength",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 223120,
+    "size": 74,
+    "name": "saitenSongSecGetSingIntro",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 223200,
+    "size": 2,
+    "name": "saitenSongSecSetSingIntro",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 223216,
+    "size": 81,
+    "name": "saitenSongSecInfo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 223312,
+    "size": 53,
+    "name": "saitenSongSecGetAntePoste",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 223376,
+    "size": 20,
+    "name": "saitenSongSecGetAntePosteInfo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 223408,
+    "size": 65,
+    "name": "saitenSongSecGetSS",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 223488,
+    "size": 670,
+    "name": "GetOvertoneSocre",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 224160,
+    "size": 654,
+    "name": "GetEmotionSocre",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 224816,
+    "size": 686,
+    "name": "GetVibrateSocre",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 225504,
+    "size": 606,
+    "name": "GetTimingENKASocre",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 226112,
+    "size": 606,
+    "name": "GetScopeSocre",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 226720,
+    "size": 7,
+    "name": "GetMaxTotalScoreSts",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 226736,
+    "size": 124,
+    "name": "GetTotalDecreRate",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 226864,
+    "size": 7,
+    "name": "GetTotalScoreFFSts",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 226880,
+    "size": 182,
+    "name": "GetTotalFF",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 227072,
+    "size": 55,
+    "name": "GetTotalResetVideoScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 227136,
+    "size": 1049,
+    "name": "GetTotalScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 228192,
+    "size": 7,
+    "name": "saitenSetClkID",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 228208,
+    "size": 5,
+    "name": "_sai_pthread_mutex_lock",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 228224,
+    "size": 5,
+    "name": "_sai_pthread_mutex_unlock",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 228240,
+    "size": 303,
+    "name": "saitenInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 228544,
+    "size": 280,
+    "name": "saitenTerminate",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 228832,
+    "size": 426,
+    "name": "saitenPowerOn",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 229264,
+    "size": 368,
+    "name": "saitenPowerOff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 229632,
+    "size": 529,
+    "name": "saitenOpenInfo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 230176,
+    "size": 765,
+    "name": "saitenOpen",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 230944,
+    "size": 258,
+    "name": "saitenClose",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 231216,
+    "size": 19,
+    "name": "saitenTestOpened",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 231248,
+    "size": 7,
+    "name": "saitenGetStat",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 231264,
+    "size": 70,
+    "name": "saitenSetSongSettai",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 231344,
+    "size": 11,
+    "name": "saitenResetTrialValid",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 231360,
+    "size": 7,
+    "name": "saitenGetSongNum",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 231376,
+    "size": 327,
+    "name": "saitenStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 231712,
+    "size": 220,
+    "name": "saitenRestart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 231936,
+    "size": 54,
+    "name": "saitenSetTrialValid",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 232000,
+    "size": 7,
+    "name": "saitenGetTrialValid",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 232016,
+    "size": 325,
+    "name": "saitenStop",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 232352,
+    "size": 8,
+    "name": "saitenGetTrialFixTime",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 232368,
+    "size": 5,
+    "name": "saitenFinishCaloryTrial",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 232384,
+    "size": 5,
+    "name": "saitenGetCalory",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 233216,
+    "size": 14,
+    "name": "saitenEngineSetSongSettaiEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 233232,
+    "size": 10,
+    "name": "saitenEngineGetSongSettaiEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 233248,
+    "size": 13,
+    "name": "saitenEngineSetMaxTotalScoreEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 233264,
+    "size": 31,
+    "name": "saitenEngineGetMaxTotalScoreEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 233296,
+    "size": 13,
+    "name": "saitenEngineSetRandScoreEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 233312,
+    "size": 31,
+    "name": "saitenEngineGetRandScoreEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 233344,
+    "size": 71,
+    "name": "saitenEngineSetDecreScoreEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 233424,
+    "size": 31,
+    "name": "saitenEngineGetDecreRateEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 233456,
+    "size": 31,
+    "name": "saitenEngineGetDecrePos1Evo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 233488,
+    "size": 31,
+    "name": "saitenEngineGetDecrePos2Evo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 233520,
+    "size": 25,
+    "name": "saitenEngineSet100TotalScoreEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 233552,
+    "size": 31,
+    "name": "saitenEngineGet100ScoreEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 233584,
+    "size": 31,
+    "name": "saitenEngineGet100PercentageEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 233616,
+    "size": 121,
+    "name": "saitenEngineSetFFEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 233744,
+    "size": 121,
+    "name": "saitenEngineReSetFFEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 233872,
+    "size": 128,
+    "name": "saitenEngineSetFFStopEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 234000,
+    "size": 31,
+    "name": "saitenEngineGetFFEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 234032,
+    "size": 56,
+    "name": "saitenEngineSetVideoMode",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 234096,
+    "size": 31,
+    "name": "saitenEngineGetVideoMode",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 234128,
+    "size": 5,
+    "name": "saitenEngineResetVideoScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 234144,
+    "size": 45,
+    "name": "saitenEngineSetFFCtrlEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 234192,
+    "size": 41,
+    "name": "saitenEngineRestartFFCtrlEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 234240,
+    "size": 31,
+    "name": "saitenEngineGetFFCtrlScoreEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 234272,
+    "size": 31,
+    "name": "saitenEngineGetFFCtrlPercentageEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 234304,
+    "size": 298,
+    "name": "saitenEngineGetTotalScoreEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 234608,
+    "size": 6,
+    "name": "vamCheckSaitenUnit_mmk",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 234624,
+    "size": 767,
+    "name": "saitenEngineEvalRealtimeScoreEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 235392,
+    "size": 171,
+    "name": "saitenEngineEvalSectionScoreEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 235568,
+    "size": 76,
+    "name": "saitenEngineSectionResetEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 235648,
+    "size": 85,
+    "name": "EvalPhraseSetUpdate",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 235744,
+    "size": 76,
+    "name": "EvalPhraseGetUpdate",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 235824,
+    "size": 456,
+    "name": "saitenengineNoteCheck",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 236288,
+    "size": 12,
+    "name": "saitenengineNoteCheckReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 236304,
+    "size": 81,
+    "name": "saitenengineBufResetEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 236400,
+    "size": 213,
+    "name": "saitenEngineSetPitchFilterCoef",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 236624,
+    "size": 24,
+    "name": "saitenEngineSetPitchFilterHistry",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 236656,
+    "size": 225,
+    "name": "saitenEngineGetPitchFilter",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 236896,
+    "size": 205,
+    "name": "saitenEngineSetHPFilterCoef",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 237904,
+    "size": 61,
+    "name": "saitenEngineInitializeEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 237968,
+    "size": 20,
+    "name": "saitenEngineSetHPFilterHistry",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 238000,
+    "size": 218,
+    "name": "saitenEngineGetHPFilter",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 238224,
+    "size": 16,
+    "name": "saitenEngineGetReffPitchEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 238240,
+    "size": 2,
+    "name": "saitenEngineGetSungPitchEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 238256,
+    "size": 5,
+    "name": "saitenEngineGetReffVolumEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 238272,
+    "size": 7,
+    "name": "saitenEngineGetSungVolumEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 238288,
+    "size": 7,
+    "name": "saitenEngineGetOverToneVolumEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 238304,
+    "size": 10,
+    "name": "saitenEngineGetScopeEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 238320,
+    "size": 10,
+    "name": "saitenEngineGetVibrateEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 238336,
+    "size": 5,
+    "name": "saitenEngineGetTimingEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 238352,
+    "size": 5,
+    "name": "saitenEngineGetVibrateCylEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 238368,
+    "size": 7,
+    "name": "saitenEngineGetVibrateAmpEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 238384,
+    "size": 2653,
+    "name": "saitenEngineScoreCalculateEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 241040,
+    "size": 5,
+    "name": "saitenEngineGetVibrateCylVarEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 241056,
+    "size": 7,
+    "name": "saitenEngineGetVibrateAmpVarEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 241072,
+    "size": 4,
+    "name": "saitenEngineAdjustRatingMessageEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 241088,
+    "size": 53,
+    "name": "saitenengineBufNextEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 241152,
+    "size": 1849,
+    "name": "saitenEngineEvalTotalScoreLineEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 243008,
+    "size": 37,
+    "name": "saitenEngineEvalTotalScoreEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 243056,
+    "size": 17,
+    "name": "saitenEngineAdjustVolumeLevelEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 243088,
+    "size": 185,
+    "name": "saitenRefeDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 243280,
+    "size": 988,
+    "name": "saitenRefeAnalysisInfoDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 244272,
+    "size": 49,
+    "name": "saitenRefeClose",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 244336,
+    "size": 908,
+    "name": "saitenReffAnalysis_",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 245248,
+    "size": 5,
+    "name": "saitenReffAnalysis",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 245264,
+    "size": 1578,
+    "name": "saitenReffAnalizeNoteBoarder",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 246848,
+    "size": 465,
+    "name": "saitenRefeOpen",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 247328,
+    "size": 54,
+    "name": "saitenReffSetNoteBorder",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 247392,
+    "size": 54,
+    "name": "saitenReffGetNoteBorder",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 247456,
+    "size": 54,
+    "name": "saitenReffSetNoteRange",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 247520,
+    "size": 54,
+    "name": "saitenReffGetNoteRange",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 247584,
+    "size": 54,
+    "name": "saitenReffGetNoteShortRatio",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 247648,
+    "size": 2,
+    "name": "saitenReffSetNoteShortRatio",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 247664,
+    "size": 54,
+    "name": "saitenReffGetNoteLongRatio",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 247728,
+    "size": 2,
+    "name": "saitenReffSetNoteLongRatio",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 247744,
+    "size": 84,
+    "name": "saitenRefeSongInfo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 247840,
+    "size": 52,
+    "name": "saitenRefeGet",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 247904,
+    "size": 159,
+    "name": "saitenTimeGetSongSpeed",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 248064,
+    "size": 203,
+    "name": "saitenCalcTotalTime",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 248272,
+    "size": 11,
+    "name": "saitenTimeSetPause",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 248288,
+    "size": 11,
+    "name": "saitenTimeSetStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 248304,
+    "size": 20,
+    "name": "saitenCalcBaseTotalTime",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 248336,
+    "size": 17,
+    "name": "saitenResetBaseTotalTime",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 248368,
+    "size": 9,
+    "name": "saitenGetCurTime",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 248384,
+    "size": 7,
+    "name": "saitenGetTotalTime",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 248400,
+    "size": 9,
+    "name": "saitenSetTotalTime",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 248416,
+    "size": 7,
+    "name": "saitenGetQST",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 248432,
+    "size": 9,
+    "name": "saitenSetQST",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 248512,
+    "size": 2,
+    "name": "saiG100SetClkID",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 248528,
+    "size": 5,
+    "name": "_saiG100_pthread_mutex_lock",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 248544,
+    "size": 5,
+    "name": "_saiG100_pthread_mutex_unlock",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 249184,
+    "size": 105,
+    "name": "saitenG100InitializeWaitThread",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 249296,
+    "size": 182,
+    "name": "saitenG100Initialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 249488,
+    "size": 169,
+    "name": "saitenG100Terminate",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 249664,
+    "size": 50,
+    "name": "saitenG100PowerOn",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 249728,
+    "size": 3,
+    "name": "saitenG100PowerOff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 249744,
+    "size": 820,
+    "name": "saitenG100Close",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 250576,
+    "size": 6,
+    "name": "saitenG100GetVersion",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 250592,
+    "size": 7,
+    "name": "saitenG100GetEndTime",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 250608,
+    "size": 11,
+    "name": "saitenG100ResetMk2Time",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 250624,
+    "size": 26,
+    "name": "saitenG100Start",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 250656,
+    "size": 35,
+    "name": "saitenG100Stop",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 250704,
+    "size": 79,
+    "name": "saitenG100Restart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 250784,
+    "size": 66,
+    "name": "saitenG100GetLineScoreEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 250864,
+    "size": 10,
+    "name": "saitenG100GetScoreEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 250880,
+    "size": 54,
+    "name": "saitenG100EvalScoreEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 250944,
+    "size": 398,
+    "name": "saitenG100GetLineScoreMemberEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 251344,
+    "size": 38,
+    "name": "saitenG100GetScoreMember",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 251392,
+    "size": 146,
+    "name": "saitenG100GetRealtimeScoreEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 251552,
+    "size": 144,
+    "name": "saitenG100GetRealtimeSectionScoreEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 251696,
+    "size": 78,
+    "name": "saitenG100GetRealtimeSectionResetEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 251776,
+    "size": 14,
+    "name": "saitenG100GetVolForVA",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 251792,
+    "size": 16,
+    "name": "saitenG100SetVolForVA",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 251808,
+    "size": 50,
+    "name": "saitenG100GetMeterPitchPin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 251872,
+    "size": 51,
+    "name": "saitenG100GetMeterVolumePin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 251936,
+    "size": 951,
+    "name": "saitenHookMidiMsgPin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 252896,
+    "size": 19,
+    "name": "saitenEngineGetVolume",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 252928,
+    "size": 19,
+    "name": "saitenEngineGetPitch",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 252960,
+    "size": 55,
+    "name": "saitenEngineAdjustRatingMessage",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 253024,
+    "size": 17,
+    "name": "saitenEngineAdjustVolumeLevel",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 253056,
+    "size": 80,
+    "name": "saitenHookMidiMsg",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 253136,
+    "size": 169,
+    "name": "saitenHookMixMidiMsg",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 253312,
+    "size": 391,
+    "name": "saitenLoadMaxScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 253712,
+    "size": 350,
+    "name": "saitenLoadRandScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 254064,
+    "size": 513,
+    "name": "saitenLoadDecreScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 254592,
+    "size": 350,
+    "name": "saitenLoad100Score",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 254944,
+    "size": 339,
+    "name": "saitenLoadFFCtrl",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 255296,
+    "size": 102,
+    "name": "saitenG100Open",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 255872,
+    "size": 7,
+    "name": "saiG100SungTimeSetClkID",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 255888,
+    "size": 145,
+    "name": "saiG100sungtimeInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 256048,
+    "size": 73,
+    "name": "saiG100sungtimeTerminate",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 256128,
+    "size": 3,
+    "name": "saiG100sungtimePowerOff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 256144,
+    "size": 43,
+    "name": "saiG100sungtimeOpen",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 256192,
+    "size": 2,
+    "name": "saiG100sungtimePowerOn",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 256208,
+    "size": 3,
+    "name": "saiG100sungtimeClose",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 256224,
+    "size": 64,
+    "name": "saiG100sungtimeStop",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 256288,
+    "size": 185,
+    "name": "saiG100sungtimeRestart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 256480,
+    "size": 5,
+    "name": "saiG100sungtimeStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 256496,
+    "size": 13,
+    "name": "saiG100sungtimePause",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 256512,
+    "size": 242,
+    "name": "saiG100sungtimePauseOff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 256768,
+    "size": 7,
+    "name": "saiG100sungtimeGet",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 256784,
+    "size": 47,
+    "name": "saiSprMidiMsgInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 256832,
+    "size": 11,
+    "name": "saiSprMidiRsvEchoBackInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 256848,
+    "size": 7,
+    "name": "saiSprMidiGetRsvEchoBackSts",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 256864,
+    "size": 11,
+    "name": "saiSprMidiThreadCounterInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 256880,
+    "size": 7,
+    "name": "saiSprMidiGetThreadCounterSts",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 256896,
+    "size": 72,
+    "name": "saiSprMidiTimeCalc",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 256976,
+    "size": 2529,
+    "name": "saiSprMidiMsgGet",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 259520,
+    "size": 159,
+    "name": "saiSprTimeGetSongSpeed",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 259680,
+    "size": 174,
+    "name": "saiSprCalcTotalTime",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 259856,
+    "size": 11,
+    "name": "saiSprTimeSetPause",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 259872,
+    "size": 11,
+    "name": "saiSprTimeSetStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 259888,
+    "size": 58,
+    "name": "saiSprCalcBaseTotalTime",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 259952,
+    "size": 17,
+    "name": "saiSprResetBaseTotalTime",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 259984,
+    "size": 9,
+    "name": "saiSprGetCurTime",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 260000,
+    "size": 7,
+    "name": "saiSprGetTotalTime",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 260016,
+    "size": 60,
+    "name": "saiSprSetTotalTime",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 260080,
+    "size": 316,
+    "name": "saiSprMmsMtrackHook",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 260400,
+    "size": 40,
+    "name": "saiSprEnsoMarkGet",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 260448,
+    "size": 37,
+    "name": "saiSprEnsoSabiStates",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 260496,
+    "size": 61,
+    "name": "saiSprMicInit",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 260560,
+    "size": 780,
+    "name": "saiSprMicSetCurMic",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 261344,
+    "size": 7,
+    "name": "saiSprMicGetCurMic",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 261360,
+    "size": 165,
+    "name": "saiSprRtpramInit",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 261536,
+    "size": 2,
+    "name": "saiSprRtpramTerm",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 261552,
+    "size": 91,
+    "name": "saiSprGetRealTimePitch",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 261648,
+    "size": 153,
+    "name": "saiSprSetRealTimePitch",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 261808,
+    "size": 91,
+    "name": "saiSprGetRealTimeOrgPitch",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 261904,
+    "size": 153,
+    "name": "saiSprSetRealTimeOrgPitch",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 262064,
+    "size": 91,
+    "name": "saiSprGetRealTimeReliability",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 262160,
+    "size": 153,
+    "name": "saiSprSetRealTimeReliability",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 262320,
+    "size": 64,
+    "name": "saiSprGetRealTimeVol",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 262384,
+    "size": 126,
+    "name": "saiSprSetRealTimeVol",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 262512,
+    "size": 91,
+    "name": "saiSprGetRealTimeUpdate",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 262608,
+    "size": 1647,
+    "name": "saiSprSetRealTimeUpdate",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 264256,
+    "size": 91,
+    "name": "saiSprGetRealTimeSongSec",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 264352,
+    "size": 142,
+    "name": "saiSprSetRealTimeSongSec",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 265328,
+    "size": 2,
+    "name": "saiSprSetClkID",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 265344,
+    "size": 5,
+    "name": "_saispr_pthread_mutex_lock",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 265360,
+    "size": 5,
+    "name": "_saispr_pthread_mutex_unlock",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 265952,
+    "size": 110,
+    "name": "saitenSpInitializerWaitThread",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 266064,
+    "size": 156,
+    "name": "saitenSprInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 266224,
+    "size": 71,
+    "name": "saitenSprTerminate",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 266304,
+    "size": 688,
+    "name": "saitenSprPowerOn",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 266992,
+    "size": 74,
+    "name": "saitenSprPowerOff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 267072,
+    "size": 2073,
+    "name": "saitenSprOpen",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 269152,
+    "size": 255,
+    "name": "saitenSprClose",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 269408,
+    "size": 6,
+    "name": "saitenSprGetVersion",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 269424,
+    "size": 26,
+    "name": "saitenSprStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 269456,
+    "size": 23,
+    "name": "saitenSprStop",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 269488,
+    "size": 135,
+    "name": "saitenSprRestart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 269632,
+    "size": 82,
+    "name": "saitenSprGetLineScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 269728,
+    "size": 10,
+    "name": "saitenSprGetScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 269744,
+    "size": 66,
+    "name": "saitenSprEvalScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 269824,
+    "size": 93,
+    "name": "saitenSprGetRealtimeLineScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 269920,
+    "size": 10,
+    "name": "saitenSprGetRealtimeScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 269936,
+    "size": 62,
+    "name": "saitenSprSectionInit",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 270000,
+    "size": 86,
+    "name": "saitenSprSectionScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 270096,
+    "size": 78,
+    "name": "saitenSprSectionScoreLine",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 270176,
+    "size": 2253,
+    "name": "saitenSprHookMidiMsg",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 275760,
+    "size": 105,
+    "name": "saiSprFileInitializeWaitThread",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 275872,
+    "size": 179,
+    "name": "saiSprFileInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 276064,
+    "size": 66,
+    "name": "saiSprFileTerminate",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 276144,
+    "size": 468,
+    "name": "saiSprFileOpen",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 276624,
+    "size": 172,
+    "name": "saiSprFileClose",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 276800,
+    "size": 264,
+    "name": "saiSprFileRestart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 277072,
+    "size": 294,
+    "name": "saiSprFilePush",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 277376,
+    "size": 57,
+    "name": "saiSprSungInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 277440,
+    "size": 66,
+    "name": "saiSprSungSectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 277520,
+    "size": 163,
+    "name": "saiSprSungSectionResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 277696,
+    "size": 370,
+    "name": "saiSprSungResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 278080,
+    "size": 137,
+    "name": "saiSprSungRealtime",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 278224,
+    "size": 189,
+    "name": "saiSprSungAnalize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 278560,
+    "size": 268,
+    "name": "saiSprEngineAlgorithmInitELE",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 278832,
+    "size": 169,
+    "name": "saiSprEngineAlgorithmInitSCR",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 279008,
+    "size": 27,
+    "name": "saiSprEngineSettaiLowLimitInit",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 279040,
+    "size": 171,
+    "name": "saiSprEngineInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 279216,
+    "size": 49,
+    "name": "saiSprEngineSetMaxTotalScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 279280,
+    "size": 55,
+    "name": "saiSprEngineGetMaxTotalScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 279344,
+    "size": 55,
+    "name": "saiSprEngineGetMaxTotalScoreSts",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 279408,
+    "size": 19,
+    "name": "saiSprEngineSetRandScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 279440,
+    "size": 55,
+    "name": "saiSprEngineGetRandScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 279504,
+    "size": 106,
+    "name": "saiSprEngineSetDecreScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 279616,
+    "size": 137,
+    "name": "saiSprEngineGetDecreScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 279760,
+    "size": 37,
+    "name": "saiSprEngineSet100TotalScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 279808,
+    "size": 55,
+    "name": "saiSprEngineGet100Score",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 279872,
+    "size": 55,
+    "name": "saiSprEngineGet100Percentage",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 279936,
+    "size": 140,
+    "name": "saiSprEngineSetFF",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 280080,
+    "size": 140,
+    "name": "saiSprEngineReSetFF",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 280224,
+    "size": 152,
+    "name": "saiSprEngineSetFFStop",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 280384,
+    "size": 55,
+    "name": "saiSprEngineGetFF",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 280448,
+    "size": 56,
+    "name": "saiSprEngineSetVideoMode",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 280512,
+    "size": 31,
+    "name": "saiSprEngineGetVideoMode",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 280544,
+    "size": 97,
+    "name": "saiSprEngineSetFFCtrl",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 280656,
+    "size": 91,
+    "name": "saiSprEngineRestartFFCtrl",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 280752,
+    "size": 55,
+    "name": "saiSprEngineGetFFCtrlScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 280816,
+    "size": 55,
+    "name": "saiSprEngineGetFFCtrlPercentage",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 280880,
+    "size": 55,
+    "name": "saiSprEngineGetTotalScoreFFSts",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 280944,
+    "size": 10,
+    "name": "saiSprEngineSetSongSettai",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 280960,
+    "size": 10,
+    "name": "saiSprEngineGetSongSettai",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 280976,
+    "size": 10,
+    "name": "saiSprEngineSetSongLowerLimit",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 280992,
+    "size": 10,
+    "name": "saiSprEngineGetSongLowerLimit",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 281584,
+    "size": 11,
+    "name": "saiSprEngineSetKeycon",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 281600,
+    "size": 7,
+    "name": "saiSprEngineGetKeycon",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 281616,
+    "size": 7,
+    "name": "saiSprEngineGetCurMic",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 281632,
+    "size": 282,
+    "name": "saiSprEngineGetTotalScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 281920,
+    "size": 6,
+    "name": "vamCheckSaitenUnit_spr",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 281936,
+    "size": 1281,
+    "name": "saiSprEngineEvalTotalScoreLine",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 283232,
+    "size": 1501,
+    "name": "saiSprEngineEvalTotalScoreMix",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 284736,
+    "size": 128,
+    "name": "saiSprEngineEvalTotalScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 284864,
+    "size": 802,
+    "name": "saiSprEngineEvalRealtimeScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 285680,
+    "size": 979,
+    "name": "saiSprEngineEvalSectionScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 286672,
+    "size": 5,
+    "name": "saiSprEngineEvalSectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 286688,
+    "size": 121,
+    "name": "saiSprEngineScoreCalculate",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 286816,
+    "size": 41,
+    "name": "saiSprEngineScoreCalculateMix",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 286864,
+    "size": 147,
+    "name": "saiSprEngineSetLPFilterCoef",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 287024,
+    "size": 24,
+    "name": "saiSprEngineSetLPFilterHistry",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 287056,
+    "size": 225,
+    "name": "saiSprEngineGetFirstLPFilter",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 287296,
+    "size": 205,
+    "name": "saiSprEngineSetHPFilterCoef",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 287504,
+    "size": 20,
+    "name": "saiSprEngineSetHPFilterHistry",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 287536,
+    "size": 218,
+    "name": "saiSprEngineGetHPFilter",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 287760,
+    "size": 35,
+    "name": "saiSprEngineMixAddCalc",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 287808,
+    "size": 2,
+    "name": "saiSprEngineMixAveCalc",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 287824,
+    "size": 16,
+    "name": "saiSprEngineGetReffPitch",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 287840,
+    "size": 2,
+    "name": "saiSprEngineGetSungPitch",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 287856,
+    "size": 5,
+    "name": "saiSprEngineGetReffVolum",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 287872,
+    "size": 7,
+    "name": "saiSprEngineGetSungVolum",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 287888,
+    "size": 7,
+    "name": "saiSprEngineGetOverToneVolum",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 287904,
+    "size": 10,
+    "name": "saiSprSprEngineGetScope",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 287920,
+    "size": 10,
+    "name": "saiSprEngineGetVibrate",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 287936,
+    "size": 5,
+    "name": "saiSprEngineGetTiming",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 287952,
+    "size": 5,
+    "name": "saiSprEngineGetVibrateCyl",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 287968,
+    "size": 7,
+    "name": "saiSprEngineGetVibrateAmp",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 287984,
+    "size": 2297,
+    "name": "saiSprEngineAnaScoreCalculate",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 290288,
+    "size": 482,
+    "name": "saiSprEngineAnaScoreCalculateMix",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 290784,
+    "size": 6010,
+    "name": "saiSprEngineRTCallRealtimeResultMix",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 296800,
+    "size": 3970,
+    "name": "saiSprEngineRTEvalRealtimeScoreLine",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 300784,
+    "size": 1807,
+    "name": "saiSprEngineSCEvalSectionScoreLineMix",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 302592,
+    "size": 1481,
+    "name": "saiSprEngineSCEvalSectionScoreLine",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 304080,
+    "size": 550,
+    "name": "saiSprEngineSCEvalSectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 304640,
+    "size": 4889,
+    "name": "saiSprEngineRCallResultLine",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 309536,
+    "size": 5261,
+    "name": "saiSprEngineRCallResultMix",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 315232,
+    "size": 293,
+    "name": "saiSprEngineSCRResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 315536,
+    "size": 804,
+    "name": "saiSprEngineSCRResultSec",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 316352,
+    "size": 168,
+    "name": "saitenConfGetTalken",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 317280,
+    "size": 102,
+    "name": "saitenConfAtoI",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 317392,
+    "size": 18,
+    "name": "saitenConfInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 317424,
+    "size": 2,
+    "name": "saitenConfTerminate",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 317440,
+    "size": 397,
+    "name": "saitenConfReadConfig",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 317840,
+    "size": 135,
+    "name": "saiSprConfCommon",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 317984,
+    "size": 287,
+    "name": "saiSprConfCommonDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 318272,
+    "size": 56,
+    "name": "saitenConfAllVersion",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 318336,
+    "size": 56,
+    "name": "saitenConfAllFile",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 318400,
+    "size": 56,
+    "name": "saitenConfAllMTC",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 318464,
+    "size": 56,
+    "name": "saitenConfAllPrintf",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 318528,
+    "size": 247,
+    "name": "saitenConfAllDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 318784,
+    "size": 43,
+    "name": "saitenConfAllSetVer",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 318832,
+    "size": 7,
+    "name": "saitenConfAllGetVer",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 318848,
+    "size": 56,
+    "name": "saisprConfDSPVersion",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 318912,
+    "size": 56,
+    "name": "saisprConfDSPPrintf",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 318976,
+    "size": 153,
+    "name": "saisprConfDSPDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 319136,
+    "size": 43,
+    "name": "saisprConfDSPSetVer",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 319184,
+    "size": 7,
+    "name": "saisprConfDSPGetVer",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 319200,
+    "size": 56,
+    "name": "saisprConfElementVersion",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 319264,
+    "size": 56,
+    "name": "saisprConfElementPrintf",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 319328,
+    "size": 345,
+    "name": "saisprConfElementDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 319680,
+    "size": 11,
+    "name": "saisprConfElementInitVer",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 319696,
+    "size": 43,
+    "name": "saisprConfElementSetVer",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 319744,
+    "size": 7,
+    "name": "saisprConfElementGetVer",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 319760,
+    "size": 56,
+    "name": "saisprConfScoreingVersion",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 319824,
+    "size": 56,
+    "name": "saisprConfScoreingPrintf",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 319888,
+    "size": 217,
+    "name": "saisprConfScoreingDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 320112,
+    "size": 11,
+    "name": "saisprConfScoreingInitVer",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 320128,
+    "size": 43,
+    "name": "saisprConfScoreingSetVer",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 320176,
+    "size": 7,
+    "name": "saisprConfScoreingGetVer",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 320192,
+    "size": 30,
+    "name": "saiSprUtilitySetParam",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 320224,
+    "size": 84,
+    "name": "saiSprUtilityFindDivideDB",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 320320,
+    "size": 79,
+    "name": "saiSprUtilityFindDivideUSDB",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 320400,
+    "size": 78,
+    "name": "saiSprUtilityFindUnderDivideDB",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 320480,
+    "size": 86,
+    "name": "saiSprUtilityFindUnderDivideUSDB",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 320576,
+    "size": 147,
+    "name": "saiSprUtilityGetMaxMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 320736,
+    "size": 174,
+    "name": "saiSprUtilityGetMaxMinPlace",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 320912,
+    "size": 117,
+    "name": "saiSprUtilityGetMaxMinIncZero",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 321040,
+    "size": 182,
+    "name": "saiSprUtilityGetdMaxMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 321232,
+    "size": 65,
+    "name": "saiSprUtilityGetAve",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 321312,
+    "size": 66,
+    "name": "saiSprUtilityGetdAve",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 321392,
+    "size": 102,
+    "name": "saiSprUtilityGetStdev",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 321504,
+    "size": 98,
+    "name": "saiSprUtilityGetdStdev",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 321616,
+    "size": 175,
+    "name": "saiSprUtilityBubbleSort",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 321792,
+    "size": 361,
+    "name": "saiSprUtilityLeastSquareMethod",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 322160,
+    "size": 62,
+    "name": "saiSprUtilityCalcScoreingAdd",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 322224,
+    "size": 70,
+    "name": "saiSprUtilityCalcScoreingAve",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 322304,
+    "size": 53,
+    "name": "saiSprMemmoveBufInit",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 322368,
+    "size": 55,
+    "name": "saiSprMemmoveBufPush",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 322432,
+    "size": 68,
+    "name": "saiSprMemmoveBufWrite",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 322512,
+    "size": 48,
+    "name": "saiSprMemmoveBufAccess",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 322560,
+    "size": 77,
+    "name": "saiSprMemmoveBufDirAccess",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 322640,
+    "size": 226,
+    "name": "saiSprMemmoveBufCopy",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 322880,
+    "size": 183,
+    "name": "saiSprMemmoveBufMemset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 323072,
+    "size": 27,
+    "name": "saiSprMemmoveStructInit",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 323104,
+    "size": 64,
+    "name": "saiSprMemmoveStructPush",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 323168,
+    "size": 88,
+    "name": "saiSprMemmoveStructWrite",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 323264,
+    "size": 67,
+    "name": "saiSprMemmoveStructAcsess",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 323344,
+    "size": 98,
+    "name": "saiSprMemmoveStructDirAcsess",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 323456,
+    "size": 273,
+    "name": "saiSprMemmoveStructCopy",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 335872,
+    "size": 5289,
+    "name": "saiSprNoteInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 341168,
+    "size": 143,
+    "name": "saiSprNoteAnalyze",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 341312,
+    "size": 111,
+    "name": "saiSprNoteRealTimeResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 341424,
+    "size": 111,
+    "name": "saiSprNoteResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 341536,
+    "size": 272,
+    "name": "saiSprNoteSectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 341808,
+    "size": 342,
+    "name": "saiSprNoteSectionResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 342160,
+    "size": 8,
+    "name": "saiSprNoteAcdcInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 342176,
+    "size": 163,
+    "name": "saiSprNoteACDCInitNote",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 342352,
+    "size": 215,
+    "name": "saiSprNoteACDCSetNote",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 342576,
+    "size": 2248,
+    "name": "saiSprNoteAcdcCalcNote",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 344832,
+    "size": 507,
+    "name": "saiSprNoteCalcNoteCheckACDC",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 345344,
+    "size": 323,
+    "name": "saiSprNoteCheckAcdcCalcNote",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 345680,
+    "size": 8,
+    "name": "saiSprNoteArrInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 345696,
+    "size": 58,
+    "name": "saiSprNoteArrCollect",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 345760,
+    "size": 419,
+    "name": "saiSprNoteArrGet",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 346192,
+    "size": 8,
+    "name": "saiSprNoteConcInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 346208,
+    "size": 119,
+    "name": "saiSprNoteConcScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 346336,
+    "size": 520,
+    "name": "saiSprNoteConcCollect",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 346864,
+    "size": 673,
+    "name": "saiSprNoteConc",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 347552,
+    "size": 72,
+    "name": "saisprConfElementNoteShiftStepEnka",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 347632,
+    "size": 72,
+    "name": "saisprConfElementNoteShiftStepPops",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 347712,
+    "size": 72,
+    "name": "saisprConfElementNoteShiftTime",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 347792,
+    "size": 72,
+    "name": "saisprConfElementNoteShiftCorrection",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 347872,
+    "size": 72,
+    "name": "saisprConfElementNoteShiftPitchLimit",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 347952,
+    "size": 72,
+    "name": "saisprConfElementNoteShiftLPF",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 348032,
+    "size": 72,
+    "name": "saisprConfElementNoteScoopPitchDiffU",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 348112,
+    "size": 72,
+    "name": "saisprConfElementNoteScoopPitchDiffL",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 348192,
+    "size": 72,
+    "name": "saisprConfElementNoteScoopWight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 348272,
+    "size": 72,
+    "name": "saisprConfElementNoteScoopHight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 348352,
+    "size": 72,
+    "name": "saisprConfElementNoteScoopTopDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 348432,
+    "size": 72,
+    "name": "saisprConfElementNoteScoop50cent",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 348512,
+    "size": 72,
+    "name": "saisprConfElementNoteScoopRate",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 348592,
+    "size": 72,
+    "name": "saisprConfElementNoteUIArea1",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 348672,
+    "size": 80,
+    "name": "saisprConfElementNoteUIArea3",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 348752,
+    "size": 80,
+    "name": "saisprConfElementNoteUILPF",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 348832,
+    "size": 80,
+    "name": "saisprConfElementNoteUIIWigth",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 348912,
+    "size": 80,
+    "name": "saisprConfElementNoteUIUTopBtm",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 348992,
+    "size": 80,
+    "name": "saisprConfElementNoteUIUTopMid",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 349072,
+    "size": 80,
+    "name": "saisprConfElementNoteUIUWigth",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 349152,
+    "size": 80,
+    "name": "saisprConfElementNoteUIURolledUp",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 349232,
+    "size": 80,
+    "name": "saisprConfElementNoteUIURolledUpSmple",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 349312,
+    "size": 88,
+    "name": "saisprConfElementNoteUIUQ0Q1",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 349408,
+    "size": 88,
+    "name": "saisprConfElementNoteUIUQ0Q2",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 349504,
+    "size": 80,
+    "name": "saisprConfElementNoteUIIMaxScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 349584,
+    "size": 88,
+    "name": "saisprConfElementNoteUIIMinScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 349680,
+    "size": 80,
+    "name": "saisprConfElementNoteUIINoteL",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 349760,
+    "size": 80,
+    "name": "saisprConfElementNoteUIINoteH",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 349840,
+    "size": 80,
+    "name": "saisprConfElementNoteUIUMaxBaseScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 349920,
+    "size": 88,
+    "name": "saisprConfElementNoteUIUMinBaseScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 350016,
+    "size": 88,
+    "name": "saisprConfElementNoteUIUFlatL",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 350112,
+    "size": 88,
+    "name": "saisprConfElementNoteUIUFlatH",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 350208,
+    "size": 80,
+    "name": "saisprConfElementNoteUIUSharpL",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 350288,
+    "size": 80,
+    "name": "saisprConfElementNoteUIUSharpH",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 350368,
+    "size": 88,
+    "name": "saisprConfElementNoteHorizontalInitBufSize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 350464,
+    "size": 88,
+    "name": "saisprConfElementNoteHorizontalInitPickUp",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 350560,
+    "size": 88,
+    "name": "saisprConfElementNoteHorizontalInitPitch",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 350656,
+    "size": 88,
+    "name": "saisprConfElementNoteHorizontalOutPitch",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 350752,
+    "size": 88,
+    "name": "saisprConfElementNoteHorizontalMinSample",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 350848,
+    "size": 88,
+    "name": "saisprConfElementNoteHorizontalNoteRate",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 350944,
+    "size": 88,
+    "name": "saisprConfElementNoteHorizontalNoteTime",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 351040,
+    "size": 80,
+    "name": "saisprConfElementNoteHorizontalNeighborhood",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 351120,
+    "size": 80,
+    "name": "saisprConfElementNoteHorizontalLPF",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 351200,
+    "size": 80,
+    "name": "saisprConfElementNoteHorizontalMaxBaseScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 351280,
+    "size": 88,
+    "name": "saisprConfElementNoteHorizontalMinBaseScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 351376,
+    "size": 88,
+    "name": "saisprConfElementNoteHorizontalFlatL",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 351472,
+    "size": 88,
+    "name": "saisprConfElementNoteHorizontalFlatH",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 351568,
+    "size": 80,
+    "name": "saisprConfElementNoteHorizontalSharpL",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 351648,
+    "size": 80,
+    "name": "saisprConfElementNoteHorizontalSharpH",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 351728,
+    "size": 80,
+    "name": "saisprConfElementNoteHorizontalMaxBaseScoreArr",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 351808,
+    "size": 88,
+    "name": "saisprConfElementNoteHorizontalMinBaseScoreArr",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 351904,
+    "size": 88,
+    "name": "saisprConfElementNoteHorizontalFlatLArr",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 352000,
+    "size": 88,
+    "name": "saisprConfElementNoteHorizontalFlatHArr",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 352096,
+    "size": 80,
+    "name": "saisprConfElementNoteHorizontalSharpLArr",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 352176,
+    "size": 80,
+    "name": "saisprConfElementNoteHorizontalSharpHArr",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 352256,
+    "size": 88,
+    "name": "saisprConfElementNoteConcentrationRate",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 352352,
+    "size": 88,
+    "name": "saisprConfElementNoteConcentrationTime",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 352448,
+    "size": 88,
+    "name": "saisprConfElementNoteConcentrationHeight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 352544,
+    "size": 88,
+    "name": "saisprConfElementNoteConcentrationInterval",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 352640,
+    "size": 80,
+    "name": "saisprConfElementNoteConcentrationMaxScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 352720,
+    "size": 88,
+    "name": "saisprConfElementNoteConcentrationMinScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 352816,
+    "size": 80,
+    "name": "saisprConfElementNoteConcentrationShort",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 352896,
+    "size": 80,
+    "name": "saisprConfElementNoteConcentrationLong",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 352976,
+    "size": 88,
+    "name": "saisprConfElementNoteArrengeInsert1",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 353072,
+    "size": 88,
+    "name": "saisprConfElementNoteArrengeInsert2",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 353168,
+    "size": 88,
+    "name": "saisprConfElementNoteArrengeInsert3",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 353264,
+    "size": 88,
+    "name": "saisprConfElementNoteArrengeDeletion1",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 353360,
+    "size": 88,
+    "name": "saisprConfElementNoteArrengeDeletion2",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 353456,
+    "size": 88,
+    "name": "saisprConfElementNoteArrengeDeletion3",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 353552,
+    "size": 80,
+    "name": "saisprConfElementNoteArrengeCandidate",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 353632,
+    "size": 88,
+    "name": "saisprConfElementNoteAcDcOutSample",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 353728,
+    "size": 88,
+    "name": "saisprConfElementNoteAcDcDcBase",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 353824,
+    "size": 88,
+    "name": "saisprConfElementNoteAcDcDcLongNote",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 353920,
+    "size": 88,
+    "name": "saisprConfElementNoteAcDcXaxis",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 354016,
+    "size": 80,
+    "name": "saisprConfElementNoteAcDcSlope",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 354096,
+    "size": 80,
+    "name": "saisprConfElementNoteAcDcNoteL",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 354176,
+    "size": 88,
+    "name": "saisprConfElementNoteAcDcNoteH",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 354272,
+    "size": 80,
+    "name": "saisprConfElementNoteAcDcOK1BaseScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 354352,
+    "size": 80,
+    "name": "saisprConfElementNoteAcDcOK2BaseScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 354432,
+    "size": 80,
+    "name": "saisprConfElementNoteAcDcOK3BaseScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 354512,
+    "size": 80,
+    "name": "saisprConfElementNoteAcDcOKCrack",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 354592,
+    "size": 80,
+    "name": "saisprConfElementNoteWaitLow",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 354672,
+    "size": 80,
+    "name": "saisprConfElementNoteWaitMid",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 354752,
+    "size": 80,
+    "name": "saisprConfElementNoteWaitHi",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 354832,
+    "size": 80,
+    "name": "saisprConfElementNoteWaitLength1",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 354912,
+    "size": 80,
+    "name": "saisprConfElementNoteWaitLength2",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 354992,
+    "size": 80,
+    "name": "saisprConfElementNoteWaitLength3",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 355072,
+    "size": 80,
+    "name": "saisprConfElementNoteWaitLength4",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 355152,
+    "size": 88,
+    "name": "saisprConfElementNoteSharpFlatAcLimit",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 355248,
+    "size": 80,
+    "name": "saisprConfElementNoteRangeReliabilityRate",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 355328,
+    "size": 80,
+    "name": "saisprConfElementNoteRangeReliabilityTime",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 355408,
+    "size": 88,
+    "name": "saisprConfElementNoteRangeOKScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 355504,
+    "size": 80,
+    "name": "saisprConfElementNoteFirstNote",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 355584,
+    "size": 80,
+    "name": "saisprConfElementNoteHighNoteWait",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 355664,
+    "size": 80,
+    "name": "saisprConfElementNoteLowNoteWait",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 355744,
+    "size": 5015,
+    "name": "saisprConfElementNoteDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 360768,
+    "size": 8,
+    "name": "saiSprNoteFirstInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 360784,
+    "size": 82,
+    "name": "saiSprNoteFirstSetSongSec",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 360880,
+    "size": 13,
+    "name": "saiSprNoteFirstReSetSongSec",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 360896,
+    "size": 54,
+    "name": "saiSprNoteFirstGet",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 361840,
+    "size": 8,
+    "name": "saiSprNoteHoriInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 361856,
+    "size": 79,
+    "name": "saiSprNoteHoriInitNote",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 361936,
+    "size": 882,
+    "name": "saiSprNoteHoriAna",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 362832,
+    "size": 1155,
+    "name": "saiSprNoteHori",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 364000,
+    "size": 8,
+    "name": "saiSprNoteSFInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 364016,
+    "size": 136,
+    "name": "saiSprNoteSF",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 364160,
+    "size": 177,
+    "name": "saiSprNoteSFACDC",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 364352,
+    "size": 139,
+    "name": "saiSprNoteShiftInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 364496,
+    "size": 427,
+    "name": "saiSprNoteNoteTagCheck",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 364928,
+    "size": 25,
+    "name": "saiSprNoteNoteTagStsChg",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 364960,
+    "size": 185,
+    "name": "saiSprNoteShiftStepCalc",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 365152,
+    "size": 312,
+    "name": "saiSprNoteShiftStepChoice",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 366016,
+    "size": 8,
+    "name": "saiSprNoteUIInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 366032,
+    "size": 2813,
+    "name": "saiSprNoteUI",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 368848,
+    "size": 8,
+    "name": "saiSprNoteWaitInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 368864,
+    "size": 232,
+    "name": "saiSprNoteWaitScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 369104,
+    "size": 8,
+    "name": "saiSprNoteBorderInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 369120,
+    "size": 1143,
+    "name": "saiSprNoteBorderCheck",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 370272,
+    "size": 80,
+    "name": "saiSprNoteBorder",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 370352,
+    "size": 58,
+    "name": "saiSprNoteBorderResultHi",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 370416,
+    "size": 54,
+    "name": "saiSprNoteBorderResultLo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 370480,
+    "size": 8,
+    "name": "saiSprNoteScoopInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 370496,
+    "size": 62,
+    "name": "saiSprNoteScoopGetNGScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 370560,
+    "size": 399,
+    "name": "saiSprNoteScoopSetNGScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 370960,
+    "size": 1007,
+    "name": "saiSprNoteScoop",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 371968,
+    "size": 572,
+    "name": "saiSprSingingInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 372544,
+    "size": 761,
+    "name": "saiSprSingingAnalyze",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 373312,
+    "size": 88,
+    "name": "saiSprSingingSectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 373408,
+    "size": 210,
+    "name": "saiSprSingingSectionResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 373632,
+    "size": 326,
+    "name": "saiSprSingingRealTimeResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 373968,
+    "size": 5,
+    "name": "saiSprSingingResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 373984,
+    "size": 21,
+    "name": "saisprConfElementSingingLpfWeight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 374016,
+    "size": 24,
+    "name": "saisprConfElementSingingHighEnvDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 374048,
+    "size": 24,
+    "name": "saisprConfElementSingingLowEnvDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 374080,
+    "size": 24,
+    "name": "saisprConfElementSingingSingingWeight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 374112,
+    "size": 24,
+    "name": "saisprConfElementSingingSingingAdd",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 374144,
+    "size": 21,
+    "name": "saisprConfElementSingingHighLowDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 374176,
+    "size": 152,
+    "name": "saisprConfElementSingingDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 374336,
+    "size": 171,
+    "name": "saiSprScoopInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 374512,
+    "size": 864,
+    "name": "saiSprScoopAnalyze",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 375376,
+    "size": 104,
+    "name": "saiSprScoopRealTimeResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 375488,
+    "size": 92,
+    "name": "saiSprScoopResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 375584,
+    "size": 60,
+    "name": "saiSprScoopSectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 375648,
+    "size": 171,
+    "name": "saiSprScoopSectionResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 375824,
+    "size": 88,
+    "name": "saisprConfElementScoopStartPitch",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 375920,
+    "size": 59,
+    "name": "saisprConfElementScoopStartPitchDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 375984,
+    "size": 88,
+    "name": "saisprConfElementScoopSlope",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 376080,
+    "size": 59,
+    "name": "saisprConfElementScoopSlopeDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 376144,
+    "size": 80,
+    "name": "saisprConfElementScoopScoopLine",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 376224,
+    "size": 59,
+    "name": "saisprConfElementScoopScoopLineDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 376288,
+    "size": 88,
+    "name": "saisprConfElementScoopTimeLimit",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 376384,
+    "size": 59,
+    "name": "saisprConfElementScoopTimeLimitDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 376448,
+    "size": 414,
+    "name": "saiSprTimingInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 376864,
+    "size": 1473,
+    "name": "saiSprTimingAnalyze",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 378352,
+    "size": 71,
+    "name": "saiSprTimingSectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 378432,
+    "size": 169,
+    "name": "saiSprTimingSectionResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 378608,
+    "size": 617,
+    "name": "saiSprTimingRealTimeResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 379232,
+    "size": 617,
+    "name": "saiSprTimingResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 379856,
+    "size": 88,
+    "name": "saisprConfElementTimingBkForwardNormal",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 379952,
+    "size": 88,
+    "name": "saisprConfElementTimingBkForwardTop",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 380048,
+    "size": 80,
+    "name": "saisprConfElementTimingNoRef",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 380128,
+    "size": 88,
+    "name": "saisprConfElementTimingLongDelay",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 380224,
+    "size": 80,
+    "name": "saisprConfElementTimingAdjust",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 380304,
+    "size": 273,
+    "name": "saisprConfElementTimingDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 380592,
+    "size": 458,
+    "name": "saiSprEmotionInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 381056,
+    "size": 64,
+    "name": "saiSprEmotionAnalyze",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 381120,
+    "size": 5,
+    "name": "saiSprEmotionSectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 381136,
+    "size": 220,
+    "name": "saiSprEmotionSectionResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 381360,
+    "size": 501,
+    "name": "saiSprEmotionRealTimeResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 381872,
+    "size": 501,
+    "name": "saiSprEmotionResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 382608,
+    "size": 187,
+    "name": "saiSprEmotionWideInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 382800,
+    "size": 1104,
+    "name": "saiSprEmotionWideAnalyze",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 383904,
+    "size": 256,
+    "name": "saiSprEmotionWideRealTimeResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 384160,
+    "size": 256,
+    "name": "saiSprEmotionWideResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 384416,
+    "size": 411,
+    "name": "saiSprEmotionG100Initialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 384832,
+    "size": 955,
+    "name": "saiSprEmotionG100Analys",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 385792,
+    "size": 101,
+    "name": "saiSprEmotionG100SectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 385904,
+    "size": 167,
+    "name": "saiSprEmotionG100SectionResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 386080,
+    "size": 830,
+    "name": "saiSprEmotionG100RealTimeResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 386912,
+    "size": 830,
+    "name": "saiSprEmotionG100Result",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 387744,
+    "size": 88,
+    "name": "saisprConfElementEmotionWideLPF",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 387840,
+    "size": 88,
+    "name": "saisprConfElementEmotionWideFirstOffSet",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 387936,
+    "size": 80,
+    "name": "saisprConfElementEmotionWidePeakDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 388016,
+    "size": 80,
+    "name": "saisprConfElementEmotionG100LowerBorder",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 388096,
+    "size": 80,
+    "name": "saisprConfElementEmotionG100UpperBorder",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 388176,
+    "size": 88,
+    "name": "saisprConfElementEmotionG100HPF",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 388272,
+    "size": 80,
+    "name": "saisprConfElementEmotionMixG100",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 388352,
+    "size": 80,
+    "name": "saisprConfElementEmotionMixG100Limit",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 388432,
+    "size": 80,
+    "name": "saisprConfElementEmotionMixWide",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 388512,
+    "size": 80,
+    "name": "saisprConfElementEmotionMixWideLimit",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 388592,
+    "size": 546,
+    "name": "saisprConfElementEmotionDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 390784,
+    "size": 577,
+    "name": "saiSprEmoInjusticeInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 391376,
+    "size": 954,
+    "name": "saiSprEmoInjusticeAnalyze",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 392336,
+    "size": 86,
+    "name": "saiSprEmoInjusticeSectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 392432,
+    "size": 276,
+    "name": "saiSprEmoInjusticeSectionResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 392720,
+    "size": 948,
+    "name": "saiSprEmoInjusticeRealTimeResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 393680,
+    "size": 948,
+    "name": "saiSprEmoInjusticeResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 394640,
+    "size": 80,
+    "name": "saisprConfElementEmoInjusticeOnOff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 394720,
+    "size": 80,
+    "name": "saisprConfElementEmoInjusticeBlockSampleL",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 394800,
+    "size": 80,
+    "name": "saisprConfElementEmoInjusticeBlockSampleM",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 394880,
+    "size": 80,
+    "name": "saisprConfElementEmoInjusticeBlockSampleS",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 394960,
+    "size": 80,
+    "name": "saisprConfElementEmoInjusticePitchDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 395040,
+    "size": 80,
+    "name": "saisprConfElementEmoInjusticeAvePitchDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 395120,
+    "size": 88,
+    "name": "saisprConfElementEmoInjusticeAveHarmonicRate",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 395216,
+    "size": 88,
+    "name": "saisprConfElementEmoInjusticeVolDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 395312,
+    "size": 80,
+    "name": "saisprConfElementEmoInjusticeAveVolDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 395392,
+    "size": 80,
+    "name": "saisprConfElementEmoInjusticeInjusticeWait",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 395472,
+    "size": 88,
+    "name": "saisprConfElementEmoInjusticeInjusticeLimit",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 395568,
+    "size": 80,
+    "name": "saisprConfElementEmoInjusticeInjusticeBorder",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 395648,
+    "size": 80,
+    "name": "saisprConfElementEmoInjusticeInjusticeFactor",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 395728,
+    "size": 705,
+    "name": "saisprConfElementEmoInjusticeDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 396448,
+    "size": 361,
+    "name": "saiSprSexyInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 396816,
+    "size": 1411,
+    "name": "saiSprSexyAnalyze",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 398240,
+    "size": 64,
+    "name": "saiSprSexySectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 398304,
+    "size": 110,
+    "name": "saiSprSexySectionResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 398416,
+    "size": 90,
+    "name": "saiSprSexyRealTimeResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 398512,
+    "size": 5,
+    "name": "saiSprSexyResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 398528,
+    "size": 24,
+    "name": "saisprConfElementSexyVFPaddingMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 398560,
+    "size": 24,
+    "name": "saisprConfElementSexyVFPitMax",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 398592,
+    "size": 21,
+    "name": "saisprConfElementSexySexyVolMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 398624,
+    "size": 24,
+    "name": "saisprConfElementSexyVFSequentSamp",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 398656,
+    "size": 24,
+    "name": "saisprConfElementSexyVFDiffSample",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 398688,
+    "size": 24,
+    "name": "saisprConfElementSexyVFDiffPitch",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 398720,
+    "size": 24,
+    "name": "saisprConfElementSexyVFDiffSampBlock",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 398752,
+    "size": 24,
+    "name": "saisprConfElementSexyVFDiffPitBlock",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 398784,
+    "size": 200,
+    "name": "saisprConfElementSexyDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 400016,
+    "size": 104,
+    "name": "FalsettoCalcResUnit",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 400128,
+    "size": 961,
+    "name": "saiSprFalsettoInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 401104,
+    "size": 1784,
+    "name": "saiSprFalsettoAnalyze",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 402896,
+    "size": 64,
+    "name": "saiSprFalsettoSectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 402960,
+    "size": 687,
+    "name": "saiSprFalsettoSectionResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 403648,
+    "size": 1262,
+    "name": "saiSprFalsettoRealTimeResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 404912,
+    "size": 5,
+    "name": "saiSprFalsettoResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 404928,
+    "size": 24,
+    "name": "saisprConfElementFalsettoNGSmplHarmoDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 404960,
+    "size": 24,
+    "name": "saisprConfElementFalsettoHarmoProp",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 404992,
+    "size": 24,
+    "name": "saisprConfElementFalsettoNHarmoDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 405024,
+    "size": 21,
+    "name": "saisprConfElementFalsettoHarmoPitchMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 405056,
+    "size": 21,
+    "name": "saisprConfElementFalsettoHarmoDistMaxDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 405088,
+    "size": 24,
+    "name": "saisprConfElementFalsettoPitchProp",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 405120,
+    "size": 21,
+    "name": "saisprConfElementFalsettoNPitchDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 405152,
+    "size": 24,
+    "name": "saisprConfElementFalsettoPitchSearchMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 405184,
+    "size": 24,
+    "name": "saisprConfElementFalsettoPitchSearchMax",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 405216,
+    "size": 21,
+    "name": "saisprConfElementFalsettoHarmoSearchMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 405248,
+    "size": 24,
+    "name": "saisprConfElementFalsettoHarmoSearchMaxRange",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 405280,
+    "size": 24,
+    "name": "saisprConfElementFalsettoPitchDelta1",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 405312,
+    "size": 24,
+    "name": "saisprConfElementFalsettoPitchDelta2",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 405344,
+    "size": 24,
+    "name": "saisprConfElementFalsettoHarmoDelta",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 405376,
+    "size": 21,
+    "name": "saisprConfElementFalsettoAWidth",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 405408,
+    "size": 24,
+    "name": "saisprConfElementFalsettoValueWeight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 405440,
+    "size": 24,
+    "name": "saisprConfElementFalsettoMaxRenewHarmoDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 405472,
+    "size": 24,
+    "name": "saisprConfElementFalsettoMaxRenewMagnify",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 405504,
+    "size": 21,
+    "name": "saisprConfElementFalsettoFalValMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 405536,
+    "size": 24,
+    "name": "saisprConfElementFalsettoFalNoteSampMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 405568,
+    "size": 21,
+    "name": "saisprConfElementFalsettoRefDeltaMax",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 405600,
+    "size": 24,
+    "name": "saisprConfElementFalsettoHarmoDiffThres",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 405632,
+    "size": 24,
+    "name": "saisprConfElementFalsettoTooFewData",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 405664,
+    "size": 560,
+    "name": "saisprConfElementFalsettoDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 406768,
+    "size": 949,
+    "name": "saiSprUnstableInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 407728,
+    "size": 6957,
+    "name": "saiSprUnstableAnalyze",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 414688,
+    "size": 127,
+    "name": "saiSprUnstableSectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 414816,
+    "size": 215,
+    "name": "saiSprUnstableSectionResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 415040,
+    "size": 164,
+    "name": "saiSprUnstableRealTimeResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 415216,
+    "size": 5,
+    "name": "saiSprUnstableResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 415232,
+    "size": 24,
+    "name": "saisprConfElementUnstableFiltStrtGap",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 415264,
+    "size": 24,
+    "name": "saisprConfElementUnstableACDCInPit",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 415296,
+    "size": 24,
+    "name": "saisprConfElementUnstableACDCOutSample",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 415328,
+    "size": 24,
+    "name": "saisprConfElementUnstableACDCOutPit",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 415360,
+    "size": 24,
+    "name": "saisprConfElementUnstableACDCOneOutPit",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 415392,
+    "size": 24,
+    "name": "saisprConfElementUnstableLpfWeight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 415424,
+    "size": 24,
+    "name": "saisprConfElementUnstableMaxMinSearchSample",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 415456,
+    "size": 21,
+    "name": "saisprConfElementUnstableMaxMinPitchDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 415488,
+    "size": 21,
+    "name": "saisprConfElementUnstableMaxMinSampDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 415520,
+    "size": 24,
+    "name": "saisprConfElementUnstableDistThresh",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 415552,
+    "size": 24,
+    "name": "saisprConfElementUnstableDistWeight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 415584,
+    "size": 24,
+    "name": "saisprConfElementUnstableHorBufSample",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 415616,
+    "size": 24,
+    "name": "saisprConfElementUnstableHorPickup",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 415648,
+    "size": 24,
+    "name": "saisprConfElementUnstableHorPickupDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 415680,
+    "size": 24,
+    "name": "saisprConfElementUnstableHorMaxMinDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 415712,
+    "size": 24,
+    "name": "saisprConfElementUnstableHorMinLen",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 415744,
+    "size": 24,
+    "name": "saisprConfElementUnstableHorGood",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 415776,
+    "size": 24,
+    "name": "saisprConfElementUnstableHorBad",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 415808,
+    "size": 24,
+    "name": "saisprConfElementUnstableUnstableWeight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 415840,
+    "size": 24,
+    "name": "saisprConfElementUnstableUnstableIntercept",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 415872,
+    "size": 488,
+    "name": "saisprConfElementUnstableDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 420896,
+    "size": 2054,
+    "name": "saiSprFFTRealDFT",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 423536,
+    "size": 354,
+    "name": "saiSprHibikiInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 423904,
+    "size": 100,
+    "name": "saiSprHibikiSectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 424016,
+    "size": 171,
+    "name": "saiSprHibikiSectionResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 424192,
+    "size": 177,
+    "name": "saiSprHibikiRealTimeResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 424384,
+    "size": 1878,
+    "name": "saiSprHibikiAnalyze",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 426272,
+    "size": 5,
+    "name": "saiSprHibikiResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 426288,
+    "size": 24,
+    "name": "saisprConfElementHibikiHibikiWeight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 426320,
+    "size": 24,
+    "name": "saisprConfElementHibikiHibikiProp",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 426352,
+    "size": 21,
+    "name": "saisprConfElementHibikiHibikiMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 426384,
+    "size": 24,
+    "name": "saisprConfElementHibikiTooFewData",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 426416,
+    "size": 104,
+    "name": "saisprConfElementHibikiDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 426528,
+    "size": 32,
+    "name": "SNtoDistNum",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 426560,
+    "size": 8,
+    "name": "DistNumtoTilt",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 426576,
+    "size": 1509,
+    "name": "HBCCalcResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 428096,
+    "size": 68,
+    "name": "HBCDistCountUp",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 428176,
+    "size": 154,
+    "name": "HBCGetResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 428336,
+    "size": 1880,
+    "name": "saiSprHBCInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 430224,
+    "size": 100,
+    "name": "saiSprHBCSectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 430336,
+    "size": 181,
+    "name": "saiSprHBCSectionResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 430528,
+    "size": 203,
+    "name": "saiSprHBCRealTimeResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 430736,
+    "size": 2533,
+    "name": "saiSprHBCAnalyze",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 433280,
+    "size": 5,
+    "name": "saiSprHBCResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 433296,
+    "size": 24,
+    "name": "saisprConfElementHBCAccumSample",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 433328,
+    "size": 24,
+    "name": "saisprConfElementHBCSampPitMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 433360,
+    "size": 24,
+    "name": "saisprConfElementHBCSNProp",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 433392,
+    "size": 24,
+    "name": "saisprConfElementHBCTiltProp",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 433424,
+    "size": 24,
+    "name": "saisprConfElementHBCSNLowNProp",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 433456,
+    "size": 24,
+    "name": "saisprConfElementHBCTiltLowNProp",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 433488,
+    "size": 24,
+    "name": "saisprConfElementHBCHuskyWeight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 433520,
+    "size": 24,
+    "name": "saisprConfElementHBCBreathyWeight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 433552,
+    "size": 24,
+    "name": "saisprConfElementHBCClearWeight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 433584,
+    "size": 24,
+    "name": "saisprConfElementHBCHiNSNNum",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 433616,
+    "size": 24,
+    "name": "saisprConfElementHBCHiNSearchWidth",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 433648,
+    "size": 21,
+    "name": "saisprConfElementHBCHiNSearchMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 433680,
+    "size": 21,
+    "name": "saisprConfElementHBCHiNAveMax",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 433712,
+    "size": 21,
+    "name": "saisprConfElementHBCHiNAveDiffMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 433744,
+    "size": 21,
+    "name": "saisprConfElementHBCHiNSampMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 433776,
+    "size": 21,
+    "name": "saisprConfElementHBCHiNSampDiffMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 433808,
+    "size": 21,
+    "name": "saisprConfElementHBCHiNPitchMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 433840,
+    "size": 24,
+    "name": "saisprConfElementHBCHighNoiseSlope",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 433872,
+    "size": 24,
+    "name": "saisprConfElementHBCHighNoiseIntercept",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 433904,
+    "size": 24,
+    "name": "saisprConfElementHBCClearSlope",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 433936,
+    "size": 24,
+    "name": "saisprConfElementHBCClearIntercept",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 433968,
+    "size": 24,
+    "name": "saisprConfElementHBCHuskySlope",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 434000,
+    "size": 24,
+    "name": "saisprConfElementHBCHuskyIntercept",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 434032,
+    "size": 24,
+    "name": "saisprConfElementHBCBreathySlope",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 434064,
+    "size": 24,
+    "name": "saisprConfElementHBCBreathyIntercept",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 434096,
+    "size": 24,
+    "name": "saisprConfElementHBCMoveSampleNum",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 434128,
+    "size": 24,
+    "name": "saisprConfElementHBCTooFewData",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 434160,
+    "size": 656,
+    "name": "saisprConfElementHBCDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 434816,
+    "size": 682,
+    "name": "saiSprKobushiInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 435504,
+    "size": 1909,
+    "name": "saiSprKobushiAnalyze",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 437424,
+    "size": 67,
+    "name": "saiSprKobushiSectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 437504,
+    "size": 113,
+    "name": "saiSprKobushiSectionResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 437632,
+    "size": 105,
+    "name": "saiSprKobushiRealTimeResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 437744,
+    "size": 5,
+    "name": "saiSprKobushiResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 437760,
+    "size": 24,
+    "name": "saisprConfElementKobushiUpDetectRange",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 437792,
+    "size": 24,
+    "name": "saisprConfElementKobushiDownDetectRange",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 437824,
+    "size": 24,
+    "name": "saisprConfElementKobushiSungScope",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 437856,
+    "size": 24,
+    "name": "saisprConfElementKobushiUpDownAveRange",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 437888,
+    "size": 24,
+    "name": "saisprConfElementKobushiIllegalLowPeakDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 437920,
+    "size": 24,
+    "name": "saisprConfElementKobushiLowPBeforeUD",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 437952,
+    "size": 24,
+    "name": "saisprConfElementKobushiLowPAfterUD",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 437984,
+    "size": 24,
+    "name": "saisprConfElementKobushiIllegalHighPeakDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 438016,
+    "size": 24,
+    "name": "saisprConfElementKobushiHighPBeforeUD",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 438048,
+    "size": 24,
+    "name": "saisprConfElementKobushiHighPAfterUD",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 438080,
+    "size": 24,
+    "name": "saisprConfElementKobushiSleepSamp",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 438112,
+    "size": 21,
+    "name": "saisprConfElementKobushiSingingProp",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 438144,
+    "size": 296,
+    "name": "saisprConfElementKobushiDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 438448,
+    "size": 333,
+    "name": "saiSprFallInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 438784,
+    "size": 1125,
+    "name": "saiSprFallAnalyze",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 439920,
+    "size": 67,
+    "name": "saiSprFallSectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 440000,
+    "size": 113,
+    "name": "saiSprFallSectionResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 440128,
+    "size": 105,
+    "name": "saiSprFallRealTimeResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 440240,
+    "size": 5,
+    "name": "saiSprFallResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 440256,
+    "size": 24,
+    "name": "saisprConfElementFallNeedFallTimeStd",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 440288,
+    "size": 24,
+    "name": "saisprConfElementFallRefRange",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 440320,
+    "size": 24,
+    "name": "saisprConfElementFallFallPitMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 440352,
+    "size": 24,
+    "name": "saisprConfElementFallStartPitDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 440384,
+    "size": 24,
+    "name": "saisprConfElementFallNeedAfterSpacing",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 440416,
+    "size": 24,
+    "name": "saisprConfElementFallNeedBeforeFlat",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 440448,
+    "size": 152,
+    "name": "saisprConfElementFallDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 441424,
+    "size": 1434,
+    "name": "GetVibType",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 442864,
+    "size": 376,
+    "name": "PutToSum",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 446480,
+    "size": 597,
+    "name": "VibCalcResUnit",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 447088,
+    "size": 1699,
+    "name": "saiSprVibInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 448800,
+    "size": 3488,
+    "name": "saiSprVibAnalyze",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 452288,
+    "size": 122,
+    "name": "saiSprVibSectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 452416,
+    "size": 262,
+    "name": "saiSprVibSectionResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 452688,
+    "size": 199,
+    "name": "saiSprVibRealTimeResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 452896,
+    "size": 5,
+    "name": "saiSprVibResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 452912,
+    "size": 24,
+    "name": "saisprConfElementVibPitchDelta",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 452944,
+    "size": 24,
+    "name": "saisprConfElementVibMaxFAve",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 452976,
+    "size": 24,
+    "name": "saisprConfElementVibMinFAve",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453008,
+    "size": 24,
+    "name": "saisprConfElementVibMaxFDev",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453040,
+    "size": 24,
+    "name": "saisprConfElementVibMaxPDev",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453072,
+    "size": 24,
+    "name": "saisprConfElementVibMinPitch",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453104,
+    "size": 24,
+    "name": "saisprConfElementVibMaxMPM",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453136,
+    "size": 24,
+    "name": "saisprConfElementVibMaxPSlp",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453168,
+    "size": 24,
+    "name": "saisprConfElementVibQualDevWeight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453200,
+    "size": 24,
+    "name": "saisprConfElementVibQualLowWeight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453232,
+    "size": 24,
+    "name": "saisprConfElementVibQualHighWeight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453264,
+    "size": 24,
+    "name": "saisprConfElementVibQualLowLen",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453296,
+    "size": 24,
+    "name": "saisprConfElementVibQualHighLen",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453328,
+    "size": 24,
+    "name": "saisprConfElementVibOneQualIgnore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453360,
+    "size": 24,
+    "name": "saisprConfElementVibQualMaxExtreme",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453392,
+    "size": 24,
+    "name": "saisprConfElementVibVibQualMinLen",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453424,
+    "size": 21,
+    "name": "saisprConfElementVibUpSlope",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453456,
+    "size": 21,
+    "name": "saisprConfElementVibDownSlope",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453488,
+    "size": 21,
+    "name": "saisprConfElementVibHishiSlopeL",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453520,
+    "size": 21,
+    "name": "saisprConfElementVibHishiSlopeR",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453552,
+    "size": 24,
+    "name": "saisprConfElementVibPenantSlope",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453584,
+    "size": 24,
+    "name": "saisprConfElementVibBoxCycleThresh",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453616,
+    "size": 24,
+    "name": "saisprConfElementVibBoxAmpThresh",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453648,
+    "size": 24,
+    "name": "saisprConfElementVibRepetitionWeight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453680,
+    "size": 21,
+    "name": "saisprConfElementVibHishiTimeDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453712,
+    "size": 24,
+    "name": "saisprConfElementVibPenantRatio",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453744,
+    "size": 24,
+    "name": "saisprConfElementVibHishiRatio",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453776,
+    "size": 24,
+    "name": "saisprConfElementVibFreqWeight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 453808,
+    "size": 680,
+    "name": "saisprConfElementVibDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 454496,
+    "size": 45,
+    "name": "saiSprVibMatchInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 454544,
+    "size": 279,
+    "name": "saiSprVibMatchAnalyze",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 454832,
+    "size": 58,
+    "name": "saiSprVibMatchSectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 454896,
+    "size": 138,
+    "name": "saiSprVibMatchSectionResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 455040,
+    "size": 235,
+    "name": "saiSprVibMatchRealTimeResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 455280,
+    "size": 5,
+    "name": "saiSprVibMatchResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 455296,
+    "size": 3,
+    "name": "saisprConfElementVibMatchDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 456672,
+    "size": 475,
+    "name": "saiSprVibRythmInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 457152,
+    "size": 1151,
+    "name": "saiSprVibRythmAnalyze",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 458304,
+    "size": 91,
+    "name": "saiSprVibRythmSectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 458400,
+    "size": 174,
+    "name": "saiSprVibRythmSectionResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 458576,
+    "size": 184,
+    "name": "saiSprVibRythmRealTimeResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 458768,
+    "size": 5,
+    "name": "saiSprVibRythmResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 458784,
+    "size": 24,
+    "name": "saisprConfElementVibRythmTempoShiftDiffMax",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 458816,
+    "size": 24,
+    "name": "saisprConfElementVibRythmTempoMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 458848,
+    "size": 24,
+    "name": "saisprConfElementVibRythmVibRythmProp",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 458880,
+    "size": 24,
+    "name": "saisprConfElementVibRythmVibRythmWeight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 458912,
+    "size": 104,
+    "name": "saisprConfElementVibRythmDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 459568,
+    "size": 878,
+    "name": "saiSprLongtoneInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 460448,
+    "size": 3538,
+    "name": "saiSprLongtoneAnalyze",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 464000,
+    "size": 121,
+    "name": "saiSprLongtoneSectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 464128,
+    "size": 214,
+    "name": "saiSprLongtoneSectionResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 464352,
+    "size": 166,
+    "name": "saiSprLongtoneRealTimeResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 464528,
+    "size": 5,
+    "name": "saiSprLongtoneResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 464544,
+    "size": 24,
+    "name": "saisprConfElementLongtoneMaxMinDiffMax",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 464576,
+    "size": 24,
+    "name": "saisprConfElementLongtoneDiffRefMax",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 464608,
+    "size": 21,
+    "name": "saisprConfElementLongtoneSingingProp",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 464640,
+    "size": 21,
+    "name": "saisprConfElementLongtoneStraightWeight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 464672,
+    "size": 24,
+    "name": "saisprConfElementLongtoneQualLowWeight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 464704,
+    "size": 24,
+    "name": "saisprConfElementLongtoneQualHighWeight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 464736,
+    "size": 24,
+    "name": "saisprConfElementLongtoneQualLowLen",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 464768,
+    "size": 24,
+    "name": "saisprConfElementLongtoneQualHighLen",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 464800,
+    "size": 24,
+    "name": "saisprConfElementLongtoneClearLongMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 464832,
+    "size": 24,
+    "name": "saisprConfElementLongtoneClearLongRateMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 464864,
+    "size": 24,
+    "name": "saisprConfElementLongtoneNonClearLongWeight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 464896,
+    "size": 24,
+    "name": "saisprConfElementLongtoneACDCSampleMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 464928,
+    "size": 24,
+    "name": "saisprConfElementLongtoneACDCRefMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 464960,
+    "size": 24,
+    "name": "saisprConfElementLongtoneACDCDiffRefMax",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 464992,
+    "size": 24,
+    "name": "saisprConfElementLongtoneACDCDiffRefOverMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 465024,
+    "size": 24,
+    "name": "saisprConfElementLongtoneACDCToOrgSampNum",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 465056,
+    "size": 24,
+    "name": "saisprConfElementLongtoneACDCToOrgDiffMax",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 465088,
+    "size": 24,
+    "name": "saisprConfElementLongtoneLongWeight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 465120,
+    "size": 24,
+    "name": "saisprConfElementLongtoneLongLongSampMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 465152,
+    "size": 464,
+    "name": "saisprConfElementLongtoneDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 465616,
+    "size": 349,
+    "name": "saiSprLongVibInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 465968,
+    "size": 887,
+    "name": "saiSprLongVibAnalyze",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 466864,
+    "size": 75,
+    "name": "saiSprLongVibSectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 466944,
+    "size": 153,
+    "name": "saiSprLongVibSectionResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 467104,
+    "size": 220,
+    "name": "saiSprLongVibRealTimeResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 467328,
+    "size": 5,
+    "name": "saiSprLongVibResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 467344,
+    "size": 24,
+    "name": "saisprConfElementLongVibLongVibSample",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 467376,
+    "size": 24,
+    "name": "saisprConfElementLongVibLongVibPointProp",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 467408,
+    "size": 24,
+    "name": "saisprConfElementLongVibVibLenMax",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 467440,
+    "size": 21,
+    "name": "saisprConfElementLongVibVibAmpMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 467472,
+    "size": 21,
+    "name": "saisprConfElementLongVibPitDelta",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 467504,
+    "size": 128,
+    "name": "saisprConfElementLongVibDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 467696,
+    "size": 1017,
+    "name": "saiSprShoutInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 468720,
+    "size": 4437,
+    "name": "saiSprShoutAnalyze",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 473168,
+    "size": 80,
+    "name": "saiSprShoutSectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 473248,
+    "size": 146,
+    "name": "saiSprShoutSectionResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 473408,
+    "size": 122,
+    "name": "saiSprShoutRealTimeResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 473536,
+    "size": 830,
+    "name": "saiSprShoutResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 474368,
+    "size": 21,
+    "name": "saisprConfElementShoutLpfWeight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 474400,
+    "size": 24,
+    "name": "saisprConfElementShoutHighEnvDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 474432,
+    "size": 24,
+    "name": "saisprConfElementShoutLowEnvDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 474464,
+    "size": 24,
+    "name": "saisprConfElementShoutSingingWeight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 474496,
+    "size": 24,
+    "name": "saisprConfElementShoutSingingAdd",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 474528,
+    "size": 21,
+    "name": "saisprConfElementShoutHighLowDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 474560,
+    "size": 21,
+    "name": "saisprConfElementShoutSSNonVMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 474592,
+    "size": 21,
+    "name": "saisprConfElementShoutLSNonVMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 474624,
+    "size": 21,
+    "name": "saisprConfElementShoutSSRefMax",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 474656,
+    "size": 24,
+    "name": "saisprConfElementShoutSSVTimMax",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 474688,
+    "size": 24,
+    "name": "saisprConfElementShoutSSPitMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 474720,
+    "size": 24,
+    "name": "saisprConfElementShoutSSVMaxDiffMax",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 474752,
+    "size": 24,
+    "name": "saisprConfElementShoutLSVMaxDiffMax",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 474784,
+    "size": 24,
+    "name": "saisprConfElementShoutDistLpfWeight",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 474816,
+    "size": 24,
+    "name": "saisprConfElementShoutMaxMinSearchSample",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 474848,
+    "size": 24,
+    "name": "saisprConfElementShoutMaxMinSearchStartDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 474880,
+    "size": 21,
+    "name": "saisprConfElementShoutMaxMinVolDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 474912,
+    "size": 24,
+    "name": "saisprConfElementShoutMaxMinSampDiff",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 474944,
+    "size": 24,
+    "name": "saisprConfElementShoutSSVUpDownMax",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 474976,
+    "size": 24,
+    "name": "saisprConfElementShoutLSPitDownSample",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 475008,
+    "size": 24,
+    "name": "saisprConfElementShoutLSPitDownThres",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 475040,
+    "size": 24,
+    "name": "saisprConfElementShoutLSPitDownMaxMinThres",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 475072,
+    "size": 24,
+    "name": "saisprConfElementShoutLSPitDownMin",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 475104,
+    "size": 560,
+    "name": "saisprConfElementShoutDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 475808,
+    "size": 402,
+    "name": "saiSprPhrasingInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 476224,
+    "size": 1893,
+    "name": "saiSprPhrasingAnalyze",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 478128,
+    "size": 123,
+    "name": "saiSprPhrasingSectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 478256,
+    "size": 215,
+    "name": "saiSprPhrasingSectionResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 478480,
+    "size": 171,
+    "name": "saiSprPhrasingRealTimeResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 478656,
+    "size": 5,
+    "name": "saiSprPhrasingResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 478672,
+    "size": 24,
+    "name": "saisprConfElementPhrasingNoteGap",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 478704,
+    "size": 24,
+    "name": "saisprConfElementPhrasingNoteDiffMax",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 478736,
+    "size": 24,
+    "name": "saisprConfElementPhrasingNoteLenMax",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 478768,
+    "size": 24,
+    "name": "saisprConfElementPhrasingDetectThres",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 478800,
+    "size": 104,
+    "name": "saisprConfElementPhrasingDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 478912,
+    "size": 123,
+    "name": "saiSprOvertoneInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 479040,
+    "size": 439,
+    "name": "saiSprOvertoneAnalyze",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 479488,
+    "size": 68,
+    "name": "saiSprOvertoneSectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 479568,
+    "size": 135,
+    "name": "saiSprOvertoneSectionResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 479712,
+    "size": 283,
+    "name": "saiSprOvertoneRealTimeResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 480000,
+    "size": 283,
+    "name": "saiSprOvertoneResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 480288,
+    "size": 80,
+    "name": "saisprConfElementOvertoneBorderOffset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 480368,
+    "size": 80,
+    "name": "saisprConfElementOvertoneBorderL",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 480448,
+    "size": 80,
+    "name": "saisprConfElementOvertoneBorderH",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 480528,
+    "size": 167,
+    "name": "saisprConfElementOvertoneDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 480704,
+    "size": 110,
+    "name": "saiSprScr2DWtCheck",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 480816,
+    "size": 1062,
+    "name": "saiSprScr3DWtCheck",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 481888,
+    "size": 2,
+    "name": "saiSprScrCommon3DDebDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 481904,
+    "size": 430,
+    "name": "saiSprScrCommonLinePlot6",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 482336,
+    "size": 1877,
+    "name": "saiSprScrCommon3DPlot6x6",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 484448,
+    "size": 1231,
+    "name": "saiSprScrNoteInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 485680,
+    "size": 42,
+    "name": "saiSprScrNoteResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 485728,
+    "size": 119,
+    "name": "saisprConfScoringNotePoint1",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 485856,
+    "size": 119,
+    "name": "saisprConfScoringNotePoint2",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 485984,
+    "size": 119,
+    "name": "saisprConfScoringNotePoint3",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 486112,
+    "size": 119,
+    "name": "saisprConfScoringNotePoint4",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 486240,
+    "size": 119,
+    "name": "saisprConfScoringNotePoint5",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 486368,
+    "size": 119,
+    "name": "saisprConfScoringNotePoint6",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 486496,
+    "size": 653,
+    "name": "saisprConfScoringNoteDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 487376,
+    "size": 1231,
+    "name": "saiSprScrPNoteInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 488608,
+    "size": 42,
+    "name": "saiSprScrPNoteResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 488656,
+    "size": 119,
+    "name": "saisprConfScoringPNotePoint1",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 488784,
+    "size": 151,
+    "name": "saisprConfScoringPNotePoint2",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 488944,
+    "size": 151,
+    "name": "saisprConfScoringPNotePoint3",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 489104,
+    "size": 151,
+    "name": "saisprConfScoringPNotePoint4",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 489264,
+    "size": 151,
+    "name": "saisprConfScoringPNotePoint5",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 489424,
+    "size": 151,
+    "name": "saisprConfScoringPNotePoint6",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 489584,
+    "size": 701,
+    "name": "saisprConfScoringPNoteDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 490496,
+    "size": 1095,
+    "name": "saiSprScrRythmInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 491600,
+    "size": 42,
+    "name": "saiSprScrRythmResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 491648,
+    "size": 151,
+    "name": "saisprConfScoringRythmPoint1",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 491808,
+    "size": 151,
+    "name": "saisprConfScoringRythmPoint2",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 491968,
+    "size": 151,
+    "name": "saisprConfScoringRythmPoint3",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 492128,
+    "size": 151,
+    "name": "saisprConfScoringRythmPoint4",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 492288,
+    "size": 151,
+    "name": "saisprConfScoringRythmPoint5",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 492448,
+    "size": 151,
+    "name": "saisprConfScoringRythmPoint6",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 492608,
+    "size": 704,
+    "name": "saisprConfScoringRythmDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 494368,
+    "size": 101,
+    "name": "saiSprScrExpEmoReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 494480,
+    "size": 126,
+    "name": "saiSprScrExpExpReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 494608,
+    "size": 847,
+    "name": "saiSprScrExpScpReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 495456,
+    "size": 847,
+    "name": "saiSprScrExpFallReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 496304,
+    "size": 847,
+    "name": "saiSprScrExpKbsReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 497152,
+    "size": 847,
+    "name": "saiSprScrExpSexyReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 498000,
+    "size": 847,
+    "name": "saiSprScrExpSSutReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 498848,
+    "size": 847,
+    "name": "saiSprScrExpLSutReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 499696,
+    "size": 38940,
+    "name": "saiSprScrExpInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 538640,
+    "size": 42,
+    "name": "saiSprScrExpResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 545184,
+    "size": 151,
+    "name": "saisprConfScoringEmo2DPoint1",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 545344,
+    "size": 151,
+    "name": "saisprConfScoringEmo2DPoint2",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 545504,
+    "size": 151,
+    "name": "saisprConfScoringEmo2DPoint3",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 545664,
+    "size": 151,
+    "name": "saisprConfScoringEmo2DPoint4",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 545824,
+    "size": 151,
+    "name": "saisprConfScoringEmo2DPoint5",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 545984,
+    "size": 151,
+    "name": "saisprConfScoringEmo2DPoint6",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 546144,
+    "size": 151,
+    "name": "saisprConfScoringExp2DPoint1",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 546304,
+    "size": 151,
+    "name": "saisprConfScoringExp2DPoint2",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 546464,
+    "size": 151,
+    "name": "saisprConfScoringExp2DPoint3",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 546624,
+    "size": 151,
+    "name": "saisprConfScoringExp2DPoint4",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 546784,
+    "size": 151,
+    "name": "saisprConfScoringExp2DPoint5",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 546944,
+    "size": 151,
+    "name": "saisprConfScoringExp2DPoint6",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 547104,
+    "size": 460,
+    "name": "saisprConfScoringExp3DLinePos",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 547568,
+    "size": 972,
+    "name": "saisprConfScoringExp3DLine",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 548544,
+    "size": 1020,
+    "name": "saisprConfScoringExp3DLineScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 549568,
+    "size": 2432,
+    "name": "saisprConfScoringExpDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 552224,
+    "size": 110,
+    "name": "saiSprScrStabilityCheck",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 552336,
+    "size": 102,
+    "name": "saiSprScrStabilityReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 552448,
+    "size": 827,
+    "name": "saiSprScrStabilityInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 553280,
+    "size": 42,
+    "name": "saiSprScrStabilityResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 553328,
+    "size": 151,
+    "name": "saisprConfScoringStabilityPoint1",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 553488,
+    "size": 151,
+    "name": "saisprConfScoringStabilityPoint2",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 553648,
+    "size": 151,
+    "name": "saisprConfScoringStabilityPoint3",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 553808,
+    "size": 151,
+    "name": "saisprConfScoringStabilityPoint4",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 553968,
+    "size": 151,
+    "name": "saisprConfScoringStabilityPoint5",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 554128,
+    "size": 151,
+    "name": "saisprConfScoringStabilityPoint6",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 554288,
+    "size": 704,
+    "name": "saisprConfScoringStabilityDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 555504,
+    "size": 101,
+    "name": "saiSprScrVib2DReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 555616,
+    "size": 110,
+    "name": "saiSprScrVibLt2DCheck",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 555728,
+    "size": 2,
+    "name": "saiSprScrVib2DCheck",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 555744,
+    "size": 126,
+    "name": "saiSprScrVibLt2DReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 555872,
+    "size": 1062,
+    "name": "saiSprScrVibLt3DCheck",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 556944,
+    "size": 855,
+    "name": "saiSprScrVibLt3DReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 557808,
+    "size": 8092,
+    "name": "saiSprScrVibLtInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 565904,
+    "size": 42,
+    "name": "saiSprScrVibLtResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 567424,
+    "size": 143,
+    "name": "saisprConfScoringVibLtVib2DPoint1",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 567568,
+    "size": 143,
+    "name": "saisprConfScoringVibLtVib2DPoint2",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 567712,
+    "size": 143,
+    "name": "saisprConfScoringVibLtVib2DPoint3",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 567856,
+    "size": 143,
+    "name": "saisprConfScoringVibLtVib2DPoint4",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 568000,
+    "size": 143,
+    "name": "saisprConfScoringVibLtVib2DPoint5",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 568144,
+    "size": 143,
+    "name": "saisprConfScoringVibLtVib2DPoint6",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 568288,
+    "size": 151,
+    "name": "saisprConfScoringVibLtVibLt2DPoint1",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 568448,
+    "size": 151,
+    "name": "saisprConfScoringVibLtVibLt2DPoint2",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 568608,
+    "size": 151,
+    "name": "saisprConfScoringVibLtVibLt2DPoint3",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 568768,
+    "size": 151,
+    "name": "saisprConfScoringVibLtVibLt2DPoint4",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 568928,
+    "size": 151,
+    "name": "saisprConfScoringVibLtVibLt2DPoint5",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 569088,
+    "size": 151,
+    "name": "saisprConfScoringVibLtVibLt2DPoint6",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 569248,
+    "size": 390,
+    "name": "saisprConfScoringVibLt3DLinePos",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 569648,
+    "size": 460,
+    "name": "saisprConfScoringVibLt3DLine",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 570112,
+    "size": 476,
+    "name": "saisprConfScoringVibLt3DLineScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 570592,
+    "size": 1795,
+    "name": "saisprConfScoringVibLtDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 572400,
+    "size": 246,
+    "name": "CompareParam",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 572656,
+    "size": 62,
+    "name": "CompareParamRange",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 572720,
+    "size": 2988,
+    "name": "saiSprScrCommentInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 575712,
+    "size": 4731,
+    "name": "saiSprScrCommentResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 580448,
+    "size": 24,
+    "name": "saiSprConfScoringCommentNoteSabiBad",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 580480,
+    "size": 24,
+    "name": "saiSprConfScoringCommentNoteClimaxBad",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 580512,
+    "size": 24,
+    "name": "saiSprConfScoringCommentNoteNonSabiBad",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 580544,
+    "size": 24,
+    "name": "saiSprConfScoringCommentNoteAnteriorBad",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 580576,
+    "size": 24,
+    "name": "saiSprConfScoringCommentNotePosteriorBad",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 580608,
+    "size": 24,
+    "name": "saiSprConfScoringCommentNoteIntroGood",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 580640,
+    "size": 24,
+    "name": "saiSprConfScoringCommentNoteIntroBad",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 580672,
+    "size": 24,
+    "name": "saiSprConfScoringCommentArrangeExist",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 580704,
+    "size": 24,
+    "name": "saiSprConfScoringCommentArrangeMany",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 580736,
+    "size": 24,
+    "name": "saiSprConfScoringCommentNoteHighGood",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 580768,
+    "size": 24,
+    "name": "saiSprConfScoringCommentNoteHighBad",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 580800,
+    "size": 24,
+    "name": "saiSprConfScoringCommentNoteLowGood",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 580832,
+    "size": 24,
+    "name": "saiSprConfScoringCommentNoteLowBad",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 580864,
+    "size": 21,
+    "name": "saiSprConfScoringCommentFlatSabi",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 580896,
+    "size": 21,
+    "name": "saiSprConfScoringCommentFlatNonSabi",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 580928,
+    "size": 21,
+    "name": "saiSprConfScoringCommentSharpSabi",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 580960,
+    "size": 21,
+    "name": "saiSprConfScoringCommentSharpNonSabi",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 580992,
+    "size": 24,
+    "name": "saiSprConfScoringCommentVoiceRangeWide",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581024,
+    "size": 21,
+    "name": "saiSprConfScoringCommentPhrasingGood",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581056,
+    "size": 21,
+    "name": "saiSprConfScoringCommentPhrasingBad",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581088,
+    "size": 24,
+    "name": "saiSprConfScoringCommentTimingGood",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581120,
+    "size": 21,
+    "name": "saiSprConfScoringCommentTimingAhead",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581152,
+    "size": 21,
+    "name": "saiSprConfScoringCommentTimingBehind",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581184,
+    "size": 21,
+    "name": "saiSprConfScoringCommentTimingSabiAhead",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581216,
+    "size": 21,
+    "name": "saiSprConfScoringCommentTimingNonSabiAhead",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581248,
+    "size": 21,
+    "name": "saiSprConfScoringCommentStabilityGood",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581280,
+    "size": 21,
+    "name": "saiSprConfScoringCommentStabilityBad",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581312,
+    "size": 21,
+    "name": "saiSprConfScoringCommentStabilityAnteriorBad",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581344,
+    "size": 21,
+    "name": "saiSprConfScoringCommentStabilityPosteriorBad",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581376,
+    "size": 21,
+    "name": "saiSprConfScoringCommentEmotionTooStrong",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581408,
+    "size": 21,
+    "name": "saiSprConfScoringCommentEmotionStrong",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581440,
+    "size": 21,
+    "name": "saiSprConfScoringCommentEmotionWeak",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581472,
+    "size": 21,
+    "name": "saiSprConfScoringCommentScoopMany",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581504,
+    "size": 21,
+    "name": "saiSprConfScoringCommentScoopFew",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581536,
+    "size": 21,
+    "name": "saiSprConfScoringCommentFallMany",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581568,
+    "size": 21,
+    "name": "saiSprConfScoringCommentFalsettoMany",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581600,
+    "size": 21,
+    "name": "saiSprConfScoringCommentNoteFalsettoGood",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581632,
+    "size": 21,
+    "name": "saiSprConfScoringCommentNoteFalsettoBad",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581664,
+    "size": 21,
+    "name": "saiSprConfScoringCommentNoteNextFalsettoGood",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581696,
+    "size": 21,
+    "name": "saiSprConfScoringCommentNoteNextFalsettoBad",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581728,
+    "size": 21,
+    "name": "saiSprConfScoringCommentSexyMany",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581760,
+    "size": 21,
+    "name": "saiSprConfScoringCommentLongShoutMany",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581792,
+    "size": 21,
+    "name": "saiSprConfScoringCommentShortShoutMany",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581824,
+    "size": 21,
+    "name": "saiSprConfScoringCommentKobushiMany",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581856,
+    "size": 21,
+    "name": "saiSprConfScoringCommentLongGood",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581888,
+    "size": 21,
+    "name": "saiSprConfScoringCommentVibGood",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581920,
+    "size": 21,
+    "name": "saiSprConfScoringCommentVibBad",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581952,
+    "size": 21,
+    "name": "saiSprConfScoringCommentVibLenMuch",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 581984,
+    "size": 21,
+    "name": "saiSprConfScoringCommentVibLenLittle",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 582016,
+    "size": 21,
+    "name": "saiSprConfScoringCommentVibCycleShort",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 582048,
+    "size": 21,
+    "name": "saiSprConfScoringCommentVibCycleLong",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 582080,
+    "size": 21,
+    "name": "saiSprConfScoringCommentVibAmpNarrow",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 582112,
+    "size": 21,
+    "name": "saiSprConfScoringCommentVibAmpWide",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 582144,
+    "size": 21,
+    "name": "saiSprConfScoringCommentVibRhythmGood",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 582176,
+    "size": 21,
+    "name": "saiSprConfScoringCommentLongVibGood",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 582208,
+    "size": 21,
+    "name": "saiSprConfScoringCommentHibikiStrong",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 582240,
+    "size": 21,
+    "name": "saiSprConfScoringCommentHibikiWeak",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 582272,
+    "size": 21,
+    "name": "saiSprConfScoringCommentBreathyNonSabi",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 582304,
+    "size": 21,
+    "name": "saiSprConfScoringCommentHusky",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 582336,
+    "size": 21,
+    "name": "saiSprConfScoringCommentClear",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 582368,
+    "size": 21,
+    "name": "saiSprConfScoringCommentNoiseHighTone",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 582400,
+    "size": 21,
+    "name": "saiSprConfScoringCommentMic2Stability",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 582432,
+    "size": 21,
+    "name": "saiSprConfScoringCommentMic2VibTimingGood",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 582464,
+    "size": 21,
+    "name": "saiSprConfScoringCommentMic2HibikiGood",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 582496,
+    "size": 21,
+    "name": "saiSprConfScoringCommentIntroLenTooShort",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 582528,
+    "size": 21,
+    "name": "saiSprConfScoringCommentNoteLenShortProp",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 582560,
+    "size": 21,
+    "name": "saiSprConfScoringCommentNoteLenLongProp",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 582592,
+    "size": 21,
+    "name": "saiSprConfScoringCommentNotePercentA",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 582624,
+    "size": 21,
+    "name": "saiSprConfScoringCommentNotePercentB",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 582656,
+    "size": 21,
+    "name": "saiSprConfScoringCommentNotePercentC",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 582688,
+    "size": 21,
+    "name": "saiSprConfScoringCommentTotalScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 582720,
+    "size": 234,
+    "name": "saiSprConfEQCommon",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 582960,
+    "size": 246,
+    "name": "saiSprConfEQCommonDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 583216,
+    "size": 28,
+    "name": "saiSprConfScoringCommentEQ",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 583248,
+    "size": 1866,
+    "name": "saiSprConfScoringCommentDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 587648,
+    "size": 108,
+    "name": "saiSprScrTotalNoteReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 587760,
+    "size": 133,
+    "name": "saiSprScrTotalSettaiReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 587904,
+    "size": 145,
+    "name": "saiSprScrTotalLBorderReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 588064,
+    "size": 145,
+    "name": "saiSprScrTotalTotalReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 588224,
+    "size": 855,
+    "name": "saiSprScrTotalRythmReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 589088,
+    "size": 855,
+    "name": "saiSprScrTotalExpReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 589952,
+    "size": 855,
+    "name": "saiSprScrTotalStabilityReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 590816,
+    "size": 855,
+    "name": "saiSprScrTotalVibLongReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 591680,
+    "size": 855,
+    "name": "saiSprScrTotalHibikiReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 592544,
+    "size": 855,
+    "name": "saiSprScrTotalOvertoneReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 593408,
+    "size": 54924,
+    "name": "saiSprScrTotalInitialize",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 648336,
+    "size": 50,
+    "name": "saiSprScrTotalResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 655584,
+    "size": 151,
+    "name": "saisprConfScoringTotalNote2DPoint1",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 655744,
+    "size": 151,
+    "name": "saisprConfScoringTotalNote2DPoint2",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 655904,
+    "size": 151,
+    "name": "saisprConfScoringTotalNote2DPoint3",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 656064,
+    "size": 151,
+    "name": "saisprConfScoringTotalNote2DPoint4",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 656224,
+    "size": 151,
+    "name": "saisprConfScoringTotalNote2DPoint5",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 656384,
+    "size": 151,
+    "name": "saisprConfScoringTotalNote2DPoint6",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 656544,
+    "size": 151,
+    "name": "saisprConfScoringTotalSettai2DPoint1",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 656704,
+    "size": 151,
+    "name": "saisprConfScoringTotalSettai2DPoint2",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 656864,
+    "size": 151,
+    "name": "saisprConfScoringTotalSettai2DPoint3",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 657024,
+    "size": 151,
+    "name": "saisprConfScoringTotalSettai2DPoint4",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 657184,
+    "size": 151,
+    "name": "saisprConfScoringTotalSettai2DPoint5",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 657344,
+    "size": 151,
+    "name": "saisprConfScoringTotalSettai2DPoint6",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 657504,
+    "size": 151,
+    "name": "saisprConfScoringTotalLBorder2DPoint1",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 657664,
+    "size": 151,
+    "name": "saisprConfScoringTotalLBorder2DPoint2",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 657824,
+    "size": 151,
+    "name": "saisprConfScoringTotalLBorder2DPoint3",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 657984,
+    "size": 151,
+    "name": "saisprConfScoringTotalLBorder2DPoint4",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 658144,
+    "size": 151,
+    "name": "saisprConfScoringTotalLBorder2DPoint5",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 658304,
+    "size": 151,
+    "name": "saisprConfScoringTotalLBorder2DPoint6",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 658464,
+    "size": 151,
+    "name": "saisprConfScoringTotalTotal2DPoint1",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 658624,
+    "size": 151,
+    "name": "saisprConfScoringTotalTotal2DPoint2",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 658784,
+    "size": 151,
+    "name": "saisprConfScoringTotalTotal2DPoint3",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 658944,
+    "size": 151,
+    "name": "saisprConfScoringTotalTotal2DPoint4",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 659104,
+    "size": 151,
+    "name": "saisprConfScoringTotalTotal2DPoint5",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 659264,
+    "size": 151,
+    "name": "saisprConfScoringTotalTotal2DPoint6",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 659424,
+    "size": 460,
+    "name": "saisprConfScoringTotal3DLinePos",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 659888,
+    "size": 972,
+    "name": "saisprConfScoringTotal3DLine",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 660864,
+    "size": 1020,
+    "name": "saisprConfScoringTotal3DLineScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 661888,
+    "size": 3808,
+    "name": "saisprConfScoringTotalDump",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  },
+  {
+    "address": 665696,
+    "size": 0,
+    "name": "_fini",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT"
+  }
+]

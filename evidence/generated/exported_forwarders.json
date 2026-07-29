@@ -1,0 +1,614 @@
+[
+  {
+    "address": 191792,
+    "size": 5,
+    "name": "saitenApiGetStat",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 185920,
+    "target": "saitenGetStat@plt",
+    "instructions": [
+      {
+        "address": 191792,
+        "bytes": "e9 0b e9 ff ff",
+        "instruction": "jmp\t0x2d640 <saitenGetStat@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0011_0002ed30_saitenApiGetStat.s"
+  },
+  {
+    "address": 197280,
+    "size": 5,
+    "name": "gameSaitenCurSongReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 179392,
+    "target": "saitenResetTrialValid@plt",
+    "instructions": [
+      {
+        "address": 197280,
+        "bytes": "e9 1b ba ff ff",
+        "instruction": "jmp\t0x2bcc0 <saitenResetTrialValid@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0024_000302a0_gameSaitenCurSongReset.s"
+  },
+  {
+    "address": 207152,
+    "size": 5,
+    "name": "saitenFree",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 178880,
+    "target": "free@plt",
+    "instructions": [
+      {
+        "address": 207152,
+        "bytes": "e9 8b 91 ff ff",
+        "instruction": "jmp\t0x2bac0 <free@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0040_00032930_saitenFree.s"
+  },
+  {
+    "address": 207360,
+    "size": 2,
+    "name": "saitenBufReset",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 207312,
+    "target": "saitenBufReset12",
+    "instructions": [
+      {
+        "address": 207360,
+        "bytes": "eb ce",
+        "instruction": "jmp\t0x329d0 <saitenBufReset12>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0045_00032a00_saitenBufReset.s"
+  },
+  {
+    "address": 228208,
+    "size": 5,
+    "name": "_sai_pthread_mutex_lock",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 189248,
+    "target": "pthread_mutex_lock@plt",
+    "instructions": [
+      {
+        "address": 228208,
+        "bytes": "e9 cb 67 ff ff",
+        "instruction": "jmp\t0x2e340 <pthread_mutex_lock@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0116_00037b70_sai_pthread_mutex_lock.s"
+  },
+  {
+    "address": 228224,
+    "size": 5,
+    "name": "_sai_pthread_mutex_unlock",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 184832,
+    "target": "pthread_mutex_unlock@plt",
+    "instructions": [
+      {
+        "address": 228224,
+        "bytes": "e9 7b 56 ff ff",
+        "instruction": "jmp\t0x2d200 <pthread_mutex_unlock@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0117_00037b80_sai_pthread_mutex_unlock.s"
+  },
+  {
+    "address": 232368,
+    "size": 5,
+    "name": "saitenFinishCaloryTrial",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 183104,
+    "target": "saitenCaloryFinishTrial@plt",
+    "instructions": [
+      {
+        "address": 232368,
+        "bytes": "e9 8b 3f ff ff",
+        "instruction": "jmp\t0x2cb40 <saitenCaloryFinishTrial@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0136_00038bb0_saitenFinishCaloryTrial.s"
+  },
+  {
+    "address": 232384,
+    "size": 5,
+    "name": "saitenGetCalory",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 182656,
+    "target": "saitenCaloryGetScore@plt",
+    "instructions": [
+      {
+        "address": 232384,
+        "bytes": "e9 bb 3d ff ff",
+        "instruction": "jmp\t0x2c980 <saitenCaloryGetScore@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0137_00038bc0_saitenGetCalory.s"
+  },
+  {
+    "address": 234128,
+    "size": 5,
+    "name": "saitenEngineResetVideoScore",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 186672,
+    "target": "GetTotalResetVideoScore@plt",
+    "instructions": [
+      {
+        "address": 234128,
+        "bytes": "e9 9b 46 ff ff",
+        "instruction": "jmp\t0x2d930 <GetTotalResetVideoScore@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0157_00039290_saitenEngineResetVideoScore.s"
+  },
+  {
+    "address": 238240,
+    "size": 2,
+    "name": "saitenEngineGetSungPitchEvo",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 238224,
+    "target": "saitenEngineGetReffPitchEvo",
+    "instructions": [
+      {
+        "address": 238240,
+        "bytes": "eb ee",
+        "instruction": "jmp\t0x3a290 <saitenEngineGetReffPitchEvo>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0180_0003a2a0_saitenEngineGetSungPitchEvo.s"
+  },
+  {
+    "address": 245248,
+    "size": 5,
+    "name": "saitenReffAnalysis",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 179632,
+    "target": "saitenReffAnalysis_@plt",
+    "instructions": [
+      {
+        "address": 245248,
+        "bytes": "e9 ab ff fe ff",
+        "instruction": "jmp\t0x2bdb0 <saitenReffAnalysis_@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0201_0003be00_saitenReffAnalysis.s"
+  },
+  {
+    "address": 248528,
+    "size": 5,
+    "name": "_saiG100_pthread_mutex_lock",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 189248,
+    "target": "pthread_mutex_lock@plt",
+    "instructions": [
+      {
+        "address": 248528,
+        "bytes": "e9 6b 18 ff ff",
+        "instruction": "jmp\t0x2e340 <pthread_mutex_lock@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0226_0003cad0_saiG100_pthread_mutex_lock.s"
+  },
+  {
+    "address": 248544,
+    "size": 5,
+    "name": "_saiG100_pthread_mutex_unlock",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 184832,
+    "target": "pthread_mutex_unlock@plt",
+    "instructions": [
+      {
+        "address": 248544,
+        "bytes": "e9 1b 07 ff ff",
+        "instruction": "jmp\t0x2d200 <pthread_mutex_unlock@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0227_0003cae0_saiG100_pthread_mutex_unlock.s"
+  },
+  {
+    "address": 256192,
+    "size": 2,
+    "name": "saiG100sungtimePowerOn",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 256144,
+    "target": "saiG100sungtimeOpen",
+    "instructions": [
+      {
+        "address": 256192,
+        "bytes": "eb ce",
+        "instruction": "jmp\t0x3e890 <saiG100sungtimeOpen>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0270_0003e8c0_saiG100sungtimePowerOn.s"
+  },
+  {
+    "address": 256480,
+    "size": 5,
+    "name": "saiG100sungtimeStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 256288,
+    "target": "saiG100sungtimeRestart",
+    "instructions": [
+      {
+        "address": 256480,
+        "bytes": "e9 3b ff ff ff",
+        "instruction": "jmp\t0x3e920 <saiG100sungtimeRestart>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0274_0003e9e0_saiG100sungtimeStart.s"
+  },
+  {
+    "address": 265344,
+    "size": 5,
+    "name": "_saispr_pthread_mutex_lock",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 189248,
+    "target": "pthread_mutex_lock@plt",
+    "instructions": [
+      {
+        "address": 265344,
+        "bytes": "e9 bb d6 fe ff",
+        "instruction": "jmp\t0x2e340 <pthread_mutex_lock@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0315_00040c80_saispr_pthread_mutex_lock.s"
+  },
+  {
+    "address": 265360,
+    "size": 5,
+    "name": "_saispr_pthread_mutex_unlock",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 184832,
+    "target": "pthread_mutex_unlock@plt",
+    "instructions": [
+      {
+        "address": 265360,
+        "bytes": "e9 6b c5 fe ff",
+        "instruction": "jmp\t0x2d200 <pthread_mutex_unlock@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0316_00040c90_saispr_pthread_mutex_unlock.s"
+  },
+  {
+    "address": 286672,
+    "size": 5,
+    "name": "saiSprEngineEvalSectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 180416,
+    "target": "saiSprEngineSCEvalSectionStart@plt",
+    "instructions": [
+      {
+        "address": 286672,
+        "bytes": "e9 eb 60 fe ff",
+        "instruction": "jmp\t0x2c0c0 <saiSprEngineSCEvalSectionStart@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0389_00045fd0_saiSprEngineEvalSectionStart.s"
+  },
+  {
+    "address": 287808,
+    "size": 2,
+    "name": "saiSprEngineMixAveCalc",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 287760,
+    "target": "saiSprEngineMixAddCalc",
+    "instructions": [
+      {
+        "address": 287808,
+        "bytes": "eb ce",
+        "instruction": "jmp\t0x46410 <saiSprEngineMixAddCalc>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0399_00046440_saiSprEngineMixAveCalc.s"
+  },
+  {
+    "address": 287840,
+    "size": 2,
+    "name": "saiSprEngineGetSungPitch",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 287824,
+    "target": "saiSprEngineGetReffPitch",
+    "instructions": [
+      {
+        "address": 287840,
+        "bytes": "eb ee",
+        "instruction": "jmp\t0x46450 <saiSprEngineGetReffPitch>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0401_00046460_saiSprEngineGetSungPitch.s"
+  },
+  {
+    "address": 373968,
+    "size": 5,
+    "name": "saiSprSingingResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 182816,
+    "target": "saiSprSingingRealTimeResult@plt",
+    "instructions": [
+      {
+        "address": 373968,
+        "bytes": "e9 4b 15 fd ff",
+        "instruction": "jmp\t0x2ca20 <saiSprSingingRealTimeResult@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0631_0005b4d0_saiSprSingingResult.s"
+  },
+  {
+    "address": 381120,
+    "size": 5,
+    "name": "saiSprEmotionSectionStart",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 182432,
+    "target": "saiSprEmotionG100SectionStart@plt",
+    "instructions": [
+      {
+        "address": 381120,
+        "bytes": "e9 db f7 fc ff",
+        "instruction": "jmp\t0x2c8a0 <saiSprEmotionG100SectionStart@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0667_0005d0c0_saiSprEmotionSectionStart.s"
+  },
+  {
+    "address": 398512,
+    "size": 5,
+    "name": "saiSprSexyResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 188912,
+    "target": "saiSprSexyRealTimeResult@plt",
+    "instructions": [
+      {
+        "address": 398512,
+        "bytes": "e9 3b cd fc ff",
+        "instruction": "jmp\t0x2e1f0 <saiSprSexyRealTimeResult@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0717_000614b0_saiSprSexyResult.s"
+  },
+  {
+    "address": 404912,
+    "size": 5,
+    "name": "saiSprFalsettoResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 187936,
+    "target": "saiSprFalsettoRealTimeResult@plt",
+    "instructions": [
+      {
+        "address": 404912,
+        "bytes": "e9 6b b0 fc ff",
+        "instruction": "jmp\t0x2de20 <saiSprFalsettoRealTimeResult@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0733_00062db0_saiSprFalsettoResult.s"
+  },
+  {
+    "address": 415216,
+    "size": 5,
+    "name": "saiSprUnstableResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 178816,
+    "target": "saiSprUnstableRealTimeResult@plt",
+    "instructions": [
+      {
+        "address": 415216,
+        "bytes": "e9 8b 64 fc ff",
+        "instruction": "jmp\t0x2ba80 <saiSprUnstableRealTimeResult@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0763_000655f0_saiSprUnstableResult.s"
+  },
+  {
+    "address": 426272,
+    "size": 5,
+    "name": "saiSprHibikiResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 179952,
+    "target": "saiSprHibikiRealTimeResult@plt",
+    "instructions": [
+      {
+        "address": 426272,
+        "bytes": "e9 cb 3d fc ff",
+        "instruction": "jmp\t0x2bef0 <saiSprHibikiRealTimeResult@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0791_00068120_saiSprHibikiResult.s"
+  },
+  {
+    "address": 433280,
+    "size": 5,
+    "name": "saiSprHBCResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 182624,
+    "target": "saiSprHBCRealTimeResult@plt",
+    "instructions": [
+      {
+        "address": 433280,
+        "bytes": "e9 db 2c fc ff",
+        "instruction": "jmp\t0x2c960 <saiSprHBCRealTimeResult@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0807_00069c80_saiSprHBCResult.s"
+  },
+  {
+    "address": 437744,
+    "size": 5,
+    "name": "saiSprKobushiResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 182704,
+    "target": "saiSprKobushiRealTimeResult@plt",
+    "instructions": [
+      {
+        "address": 437744,
+        "bytes": "e9 bb 1b fc ff",
+        "instruction": "jmp\t0x2c9b0 <saiSprKobushiRealTimeResult@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0841_0006adf0_saiSprKobushiResult.s"
+  },
+  {
+    "address": 440240,
+    "size": 5,
+    "name": "saiSprFallResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 189296,
+    "target": "saiSprFallRealTimeResult@plt",
+    "instructions": [
+      {
+        "address": 440240,
+        "bytes": "e9 bb 2b fc ff",
+        "instruction": "jmp\t0x2e370 <saiSprFallRealTimeResult@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0860_0006b7b0_saiSprFallResult.s"
+  },
+  {
+    "address": 452896,
+    "size": 5,
+    "name": "saiSprVibResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 188880,
+    "target": "saiSprVibRealTimeResult@plt",
+    "instructions": [
+      {
+        "address": 452896,
+        "bytes": "e9 ab f8 fb ff",
+        "instruction": "jmp\t0x2e1d0 <saiSprVibRealTimeResult@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0876_0006e920_saiSprVibResult.s"
+  },
+  {
+    "address": 455280,
+    "size": 5,
+    "name": "saiSprVibMatchResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 180432,
+    "target": "saiSprVibMatchRealTimeResult@plt",
+    "instructions": [
+      {
+        "address": 455280,
+        "bytes": "e9 5b ce fb ff",
+        "instruction": "jmp\t0x2c0d0 <saiSprVibMatchRealTimeResult@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0911_0006f270_saiSprVibMatchResult.s"
+  },
+  {
+    "address": 458768,
+    "size": 5,
+    "name": "saiSprVibRythmResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 185136,
+    "target": "saiSprVibRythmRealTimeResult@plt",
+    "instructions": [
+      {
+        "address": 458768,
+        "bytes": "e9 1b d3 fb ff",
+        "instruction": "jmp\t0x2d330 <saiSprVibRythmRealTimeResult@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0918_00070010_saiSprVibRythmResult.s"
+  },
+  {
+    "address": 464528,
+    "size": 5,
+    "name": "saiSprLongtoneResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 185072,
+    "target": "saiSprLongtoneRealTimeResult@plt",
+    "instructions": [
+      {
+        "address": 464528,
+        "bytes": "e9 5b bc fb ff",
+        "instruction": "jmp\t0x2d2f0 <saiSprLongtoneRealTimeResult@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0929_00071690_saiSprLongtoneResult.s"
+  },
+  {
+    "address": 467328,
+    "size": 5,
+    "name": "saiSprLongVibResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 182352,
+    "target": "saiSprLongVibRealTimeResult@plt",
+    "instructions": [
+      {
+        "address": 467328,
+        "bytes": "e9 cb a6 fb ff",
+        "instruction": "jmp\t0x2c850 <saiSprLongVibRealTimeResult@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0955_00072180_saiSprLongVibResult.s"
+  },
+  {
+    "address": 478656,
+    "size": 5,
+    "name": "saiSprPhrasingResult",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 188256,
+    "target": "saiSprPhrasingRealTimeResult@plt",
+    "instructions": [
+      {
+        "address": 478656,
+        "bytes": "e9 9b 91 fb ff",
+        "instruction": "jmp\t0x2df60 <saiSprPhrasingRealTimeResult@plt>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/0997_00074dc0_saiSprPhrasingResult.s"
+  },
+  {
+    "address": 555728,
+    "size": 2,
+    "name": "saiSprScrVib2DCheck",
+    "bind": "STB_GLOBAL",
+    "visibility": "STV_DEFAULT",
+    "target_address": 555616,
+    "target": "saiSprScrVibLt2DCheck",
+    "instructions": [
+      {
+        "address": 555728,
+        "bytes": "eb 8e",
+        "instruction": "jmp\t0x87a60 <saiSprScrVibLt2DCheck>"
+      }
+    ],
+    "disassembly": "raw-disasm/functions/1084_00087ad0_saiSprScrVib2DCheck.s"
+  }
+]
